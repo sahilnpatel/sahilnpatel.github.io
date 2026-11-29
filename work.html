@@ -8,47 +8,59 @@
 .work-study p {max-width: 63ch; line-height: 1.55; margin: .55rem 0; font-variant-numeric: lining-nums;}
 .work-study .work-credit {font-size: .88rem; color: #465e75; margin: 0 0 .65rem;}
 .work-study .read-more {display: inline-block; margin-top: .3rem;}
-.work-feature {display: grid; grid-template-columns: 1.35fr 1fr; gap: 30px; align-items: center; padding: clamp(18px, 3vw, 36px); margin-bottom: 30px; border-left: 3px solid #2873af; background: #f0f6fb;}
-.work-feature h3 {font-size: clamp(1.65rem, 3.5vw, 2.65rem);}
-.work-figures {display: flex; gap: clamp(18px, 3vw, 42px); margin: 0; color: #174c78;}
-.work-figures div {display: flex; flex-direction: column-reverse;}
-.work-figures dt {font-size: .87rem; line-height: 1.3;}
-.work-figures dd {margin: 0 0 .25rem; font: 400 clamp(1.9rem, 4vw, 3.5rem)/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums;}
-.work-spread .work-study {border-top: 1px solid var(--line); padding-top: 18px;}
-@media (max-width: 760px) {
-  .work-feature {grid-template-columns: 1fr; gap: 16px;}
+.research-results > h2 {margin-bottom: 0;}
+.research-results .work-study {display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px clamp(24px, 5vw, 72px); padding: 26px 0;}
+.research-results .work-study + .work-study {border-top: 1px solid var(--line);}
+.research-results .study-heading h3 {font-size: 1.25rem; line-height: 1.25;}
+.research-results .finding {margin-top: 0; color: var(--galactic); font: 600 clamp(1.1rem, 2vw, 1.38rem)/1.4 var(--font-body); font-variant-numeric: tabular-nums;}
+.research-results .finding strong {font-weight: inherit;}
+.research-results b {color: #174c78; font-weight: 650;}
+@media (max-width: 680px) {
+  .research-results .work-study {grid-template-columns: 1fr; gap: 6px; padding: 20px 0;}
 }
+.work-spread .work-study {border-top: 1px solid var(--line); padding-top: 18px;}
 @media (max-width: 620px) {
   .work-spread {grid-template-columns: 1fr; gap: 22px;}
 }
 </style></head><body><a class="skip" href="#main">Skip to content</a><header><a class="monogram" href="index.html" aria-label="Sahil Patel home">sp.</a><nav aria-label="Main navigation"><a href="index.html">home</a><a href="work.html" aria-current="page">research & work</a><a href="interests.html">interests</a><a href="hobbies.html">hobbies</a><a href="writing.html">writing</a></nav></header><main id="main">
 <div class="page-heading work-heading"><h1>Research &amp; work<span>.</span></h1></div>
-<section class="work-section" aria-labelledby="research-title">
+<section class="work-section research-results" aria-labelledby="research-title">
 <h2 id="research-title">Research</h2>
-<article class="work-feature work-study">
-  <div>
+<article class="work-study">
+  <div class="study-heading">
     <h3>Gene expression in lung cancer</h3>
-    <p class="work-credit">iResearch Institute · Research in 2023 · Published May 2026</p>
-    <p>Analyzed gene expression in non-small cell lung cancer using R, GSVA, and GEPIA2. Higher MCM5 expression correlated with lower miR-885-3p expression (<i>r</i> = −0.281). The analysis also linked MCM5 to Ras signaling and insulin-like growth factor pathways.</p>
+    <p class="work-credit">iResearch Institute · 2023<br>Published May 2026</p>
+  </div>
+  <div>
+    <p class="finding"><strong>Higher MCM5 expression correlated with lower miR-885-3p expression</strong> (<i>r</i> = −0.281).</p>
+    <p>Analyzed <b>1,129 lung tissue samples</b> and <b>22 gene sets</b> using R, GSVA, and GEPIA2. MCM5 expression was also associated with Ras signaling and insulin-like growth factor pathways.</p>
     <p>Sole-author paper in the <cite>International Journal of High School Research</cite>. Long Island Science and Engineering Fair finalist.</p>
     <a class="read-more" href="https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue10/IJHSR_2026_810_1.pdf" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
   </div>
-  <dl class="work-figures"><div><dt>lung tissue samples</dt><dd>1,129</dd></div><div><dt>gene sets</dt><dd>22</dd></div></dl>
-</article>
-<div class="work-spread">
-<article class="work-study">
-  <h3>Watching microRNA genes switch on</h3>
-  <p class="work-credit">Hammell Lab · Cold Spring Harbor Laboratory · 2025</p>
-  <p>Used live fluorescence microscopy to track <i>let-7</i> and <i>lin-4</i> in developing <i>C. elegans</i>. Measurements from 114 <i>let-7</i> nuclei captured transcription during the final larval stage. Under the same imaging conditions, <i>let-7</i> stood out more clearly against background noise than <i>lin-4</i> (Cohen’s <i>d</i> = 2.50).</p>
-  <a class="read-more" href="cshl-project-board.pdf" target="_blank" rel="noopener noreferrer">View the research poster ↗</a>
 </article>
 <article class="work-study">
-  <h3>Stress hormones in two blackbird species</h3>
-  <p class="work-credit">Lynch Lab · Hofstra University · 2024</p>
-  <p>Compared testosterone in brown-headed cowbirds and common grackles before and after 15 minutes of restraint. ELISA measurements showed higher baseline testosterone in grackles. Their concentrations exceeded the assay’s useful range, limiting the comparison after stress.</p>
-  <a class="read-more" href="hofstra-project-board.pdf" target="_blank" rel="noopener noreferrer">View the research poster ↗</a>
+  <div class="study-heading">
+    <h3>Watching microRNA genes switch on</h3>
+    <p class="work-credit">Hammell Lab · Cold Spring Harbor Laboratory · 2025</p>
+  </div>
+  <div>
+    <p class="finding"><strong><i>let-7</i> produced a clearer transcription signal than <i>lin-4</i></strong> under matched imaging conditions (Cohen’s <i>d</i> = 2.50).</p>
+    <p>Live fluorescence imaging captured <i>let-7</i> transcription during the final larval stage of <i>C. elegans</i>. The analysis included <b>114 nuclei</b> in the <i>let-7</i> group.</p>
+    <a class="read-more" href="cshl-project-board.pdf" target="_blank" rel="noopener noreferrer">View the research poster ↗</a>
+  </div>
 </article>
-</div></section>
+<article class="work-study">
+  <div class="study-heading">
+    <h3>Stress hormones in two blackbird species</h3>
+    <p class="work-credit">Lynch Lab · Hofstra University · 2024</p>
+  </div>
+  <div>
+    <p class="finding"><strong>Common grackles had higher baseline testosterone than brown-headed cowbirds</strong> (<i>p</i> = 0.0499).</p>
+    <p>Compared hormone levels before and after <b>15 minutes of restraint</b> using ELISA. Grackle concentrations exceeded the assay’s useful range, limiting the post-stress comparison.</p>
+    <a class="read-more" href="hofstra-project-board.pdf" target="_blank" rel="noopener noreferrer">View the research poster ↗</a>
+  </div>
+</article>
+</section>
 <section class="work-section" aria-labelledby="projects-title"><h2 id="projects-title">Software &amp; consulting</h2><div class="work-spread">
 <article class="work-study">
   <h3>Ankle fusion devices</h3>
