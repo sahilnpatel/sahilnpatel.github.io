@@ -1,50 +1,99 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="Sahil Patel — selected projects in biology, computation, and health technology."><title>Research & work — Sahil Patel</title><link rel="stylesheet" href="constellation.css?v=20261127-plain-helix"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='10' y='48' font-size='48' fill='%230067c7' font-family='serif'%3Es%3C/text%3E%3C/svg%3E"><style data-page-style>
-.work-list {max-width: 48rem; margin: 0 0 4rem; padding-left: 2rem;}
-.work-list li {padding: 1.25rem 0 1.5rem .5rem; border-bottom: 1px solid var(--line);}
-.work-list li::marker {color: var(--muted); font-variant-numeric: tabular-nums;}
-.work-list h2 {font: 400 clamp(1.35rem, 3vw, 1.75rem)/1.2 var(--font-display); margin: 0;}
-.work-list p {margin: .5rem 0 0; line-height: 1.55;}
-.work-list .work-detail {color: var(--muted); font-size: .9rem;}
-.work-list .read-more, .work-list details {display: block; margin-top: .65rem;}
-.work-list summary {cursor: pointer; font-size: .9rem;}
-.work-list img {display: block; width: min(100%, 18rem); height: auto; margin-top: .75rem;}
+.work-heading {margin-bottom: 0; border-bottom: 0;}
+.work-section {margin: 0 0 clamp(44px, 6vw, 78px);}
+.work-section > h2 {font: 600 1rem/1.35 var(--font-body); color: var(--galactic); margin: 0 0 22px; padding-top: 15px; border-top: 2px solid #254d75;}
+.work-spread {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 48px;}
+.work-study {min-width: 0;}
+.work-study h3 {font: 400 clamp(1.45rem, 2.5vw, 2rem)/1.12 var(--font-display); color: var(--galactic); margin: 0 0 .55rem; text-wrap: balance;}
+.work-study p {max-width: 63ch; line-height: 1.55; margin: .55rem 0; font-variant-numeric: lining-nums;}
+.work-study .work-credit {font-size: .88rem; color: #465e75; margin: 0 0 .65rem;}
+.work-study .read-more {display: inline-block; margin-top: .3rem;}
+.work-feature {display: grid; grid-template-columns: 1.35fr 1fr; gap: 30px; align-items: center; padding: clamp(18px, 3vw, 36px); margin-bottom: 30px; border-left: 3px solid #2873af; background: #f0f6fb;}
+.work-feature h3 {font-size: clamp(1.65rem, 3.5vw, 2.65rem);}
+.work-figures {display: flex; gap: clamp(18px, 3vw, 42px); margin: 0; color: #174c78;}
+.work-figures div {display: flex; flex-direction: column-reverse;}
+.work-figures dt {font-size: .87rem; line-height: 1.3;}
+.work-figures dd {margin: 0 0 .25rem; font: 400 clamp(1.9rem, 4vw, 3.5rem)/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums;}
+.work-spread .work-study {border-top: 1px solid var(--line); padding-top: 18px;}
+@media (max-width: 760px) {
+  .work-feature {grid-template-columns: 1fr; gap: 16px;}
+}
+@media (max-width: 620px) {
+  .work-spread {grid-template-columns: 1fr; gap: 22px;}
+}
 </style></head><body><a class="skip" href="#main">Skip to content</a><header><a class="monogram" href="index.html" aria-label="Sahil Patel home">sp.</a><nav aria-label="Main navigation"><a href="index.html">home</a><a href="work.html" aria-current="page">research & work</a><a href="interests.html">interests</a><a href="hobbies.html">hobbies</a><a href="writing.html">writing</a></nav></header><main id="main">
-<section class="page-heading"><h1>Research &amp; work<span>.</span></h1></section>
-<ol class="work-list">
-  <li>
-    <h2>Ankle fusion devices</h2>
-    <p class="work-detail">BioConnect at Georgia Tech · 2026</p>
-    <p>I compare ankle fusion devices and research funding options for Shotel Medical.</p>
-  </li>
-  <li>
-    <h2>Imaging microRNA transcription</h2>
-    <p class="work-detail">Hammell Lab, Cold Spring Harbor Laboratory · 2025</p>
-    <p>I studied when two microRNA genes, <em>let-7</em> and <em>lin-4</em>, are active in <em>C. elegans</em> and worked on making their fluorescent signals easier to see.</p>
-    <a class="read-more" href="cshl-project-board.pdf" target="_blank" rel="noopener noreferrer">Research poster ↗</a>
-    <details><summary>Poster presentation photo</summary><img src="research.jpg" alt="Sahil presenting his microRNA research poster" width="1200" height="1600" loading="lazy"></details>
-  </li>
-  <li>
-    <h2>Stress and testosterone in birds</h2>
-    <p class="work-detail">Lynch Lab, Hofstra University · 2024</p>
-    <p>I compared testosterone levels before and after stress in two species, brown-headed cowbirds and common grackles.</p>
-    <a class="read-more" href="hofstra-project-board.pdf" target="_blank" rel="noopener noreferrer">Research poster ↗</a>
-  </li>
-  <li>
-    <h2>Gene expression in lung cancer</h2>
-    <p class="work-detail">iResearch Institute · 2023</p>
-    <p>I analyzed 1,129 lung tissue samples and compared 22 gene sets to study how MCM5 expression relates to signaling in non-small cell lung cancer.</p>
-    <a class="read-more" href="https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue10/IJHSR_2026_810_1.pdf" target="_blank" rel="noopener noreferrer">Published paper (2026) ↗</a>
-  </li>
-  <li>
-    <h2>Listen to Lead</h2>
-    <p class="work-detail">Community service</p>
-    <p>I helped lead a youth nonprofit with 30+ members. Together we organized 20+ service events.</p>
-    <a class="read-more" href="https://www.listentolead.org/" target="_blank" rel="noopener noreferrer">Listen to Lead website ↗</a>
-  </li>
-  <li>
-    <h2>Exchange Ambulance of the Islips</h2>
-    <p class="work-detail">Emergency medical services</p>
-    <p>I logged 400+ volunteer hours, including helping ambulance crews record vital signs and prepare equipment.</p>
-  </li>
-</ol>
+<div class="page-heading work-heading"><h1>Research &amp; work<span>.</span></h1></div>
+<section class="work-section" aria-labelledby="research-title">
+<h2 id="research-title">Research</h2>
+<article class="work-feature work-study">
+  <div>
+    <h3>Gene expression in lung cancer</h3>
+    <p class="work-credit">iResearch Institute · Research in 2023 · Published May 2026</p>
+    <p>Analyzed gene expression in non-small cell lung cancer using R, GSVA, and GEPIA2. Higher MCM5 expression correlated with lower miR-885-3p expression (<i>r</i> = −0.281). The analysis also linked MCM5 to Ras signaling and insulin-like growth factor pathways.</p>
+    <p>Sole-author paper in the <cite>International Journal of High School Research</cite>. Long Island Science and Engineering Fair finalist.</p>
+    <a class="read-more" href="https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue10/IJHSR_2026_810_1.pdf" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+  </div>
+  <dl class="work-figures"><div><dt>lung tissue samples</dt><dd>1,129</dd></div><div><dt>gene sets</dt><dd>22</dd></div></dl>
+</article>
+<div class="work-spread">
+<article class="work-study">
+  <h3>Watching microRNA genes switch on</h3>
+  <p class="work-credit">Hammell Lab · Cold Spring Harbor Laboratory · 2025</p>
+  <p>Used live fluorescence microscopy to track <i>let-7</i> and <i>lin-4</i> in developing <i>C. elegans</i>. Measurements from 114 <i>let-7</i> nuclei captured transcription during the final larval stage. Under the same imaging conditions, <i>let-7</i> stood out more clearly against background noise than <i>lin-4</i> (Cohen’s <i>d</i> = 2.50).</p>
+  <a class="read-more" href="cshl-project-board.pdf" target="_blank" rel="noopener noreferrer">View the research poster ↗</a>
+</article>
+<article class="work-study">
+  <h3>Stress hormones in two blackbird species</h3>
+  <p class="work-credit">Lynch Lab · Hofstra University · 2024</p>
+  <p>Compared testosterone in brown-headed cowbirds and common grackles before and after 15 minutes of restraint. ELISA measurements showed higher baseline testosterone in grackles. Their concentrations exceeded the assay’s useful range, limiting the comparison after stress.</p>
+  <a class="read-more" href="hofstra-project-board.pdf" target="_blank" rel="noopener noreferrer">View the research poster ↗</a>
+</article>
+</div></section>
+<section class="work-section" aria-labelledby="projects-title"><h2 id="projects-title">Software &amp; consulting</h2><div class="work-spread">
+<article class="work-study">
+  <h3>Ankle fusion devices</h3>
+  <p class="work-credit">General Analyst · BioConnect at Georgia Tech · 2026</p>
+  <p>Compared curved and straight fixation nails for Shotel Medical’s ankle fusion system. Evaluated orthopedic market estimates, competing devices, and funding options. The team’s partnership report outlined roles for surgeons, clinical evaluators, and distributors.</p>
+</article>
+<article class="work-study">
+  <h3>Ostinato</h3>
+  <p class="work-credit">Robotics team project · 2026</p>
+  <p>Developed a camera-based assessment prototype that estimates breathing from chest movement and checks for a hand raise when the signal is weak. Tested the workflow with synthetic video. Accuracy on people remains unmeasured.</p>
+  <a class="read-more" href="https://sahilnpatel.github.io/ostinato/live.html" target="_blank" rel="noopener noreferrer">Open the camera demo ↗</a>
+</article>
+<article class="work-study">
+  <h3>Buzzle</h3>
+  <p class="work-credit">Puzzle software · 2026</p>
+  <p>Built three games that record how players learn unfamiliar rules. Wiring Lab uses circuits, Symbol Workshop uses visual patterns, and Robot Replay lets players test a rule against a new map.</p>
+  <a class="read-more" href="https://buzzle-six.vercel.app/" target="_blank" rel="noopener noreferrer">Explore Buzzle ↗</a>
+</article>
+</div></section>
+<section class="work-section" aria-labelledby="service-title"><h2 id="service-title">Leadership &amp; service</h2><div class="work-spread">
+<article class="work-study">
+  <h3>Listen to Lead</h3>
+  <p class="work-credit">Co-founder &amp; president · 2023–2026</p>
+  <p>Built a youth-led nonprofit with <strong>30+ members, 20+ events, and 15+ sponsors</strong>. The team organized a 5K that raised $6,000, collected over 1,000 pounds of food, and taught technology workshops at senior living communities. Received District 10’s Youth Award.</p>
+  <a class="read-more" href="https://www.listentolead.org/" target="_blank" rel="noopener noreferrer">Visit Listen to Lead ↗</a>
+</article>
+<article class="work-study">
+  <h3>Eagle project &amp; National Scout Youth Council</h3>
+  <p class="work-credit">Scouting America · Troop 205</p>
+  <p>Organized an outdoor visiting space at a nursing and rehabilitation center so residents could see family during COVID restrictions. Earned Eagle Scout at age 13. In 2022, selected as one of 25 national youth council members and led a team that presented environmental recommendations to the national committee.</p>
+</article>
+<article class="work-study">
+  <h3>Ambulance service</h3>
+  <p class="work-credit">Exchange Ambulance of the Islips · Youth squad &amp; ambulance volunteer</p>
+  <p>Completed <strong>400+ service hours over 3½ years</strong>. On ambulance shifts, assisted crews with vital signs, medical equipment, and patient-care reports. Received the Longevity Award.</p>
+</article>
+<article class="work-study">
+  <h3>Leukemia &amp; Lymphoma Society fundraising</h3>
+  <p class="work-credit">Long Island · Campaign team member</p>
+  <p>Served on the fundraising team that raised <strong>$92,374</strong> and placed second on Long Island.</p>
+</article>
+<article class="work-study">
+  <h3>Student leadership &amp; tutoring</h3>
+  <p class="work-credit">Saint Anthony’s High School</p>
+  <p>Co-led the Science National Honor Society and served as treasurer of the National and Math honor societies. Logged 300+ hours of school service during senior year, including tutoring and student events. Led Mock Trial for three years.</p>
+</article>
+</div></section>
 </main><footer><span>Long Island → Atlanta</span><span><a href="mailto:sahilpatel@gatech.edu">email ↗</a> · <a href="https://www.linkedin.com/in/sahilpatel880/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a> · <a href="https://github.com/sahilnpatel" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><script src="app.js?v=20261126-dna-only"></script></body></html>
