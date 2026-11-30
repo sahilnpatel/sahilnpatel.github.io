@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-11-30-open-weight-safety-standards",
+      "date": "2026-11-30",
+      "title": "Reflection proposes NIST standards for open-weight AI",
+      "summary": "Reflection’s November 30, 2026 proposal asks NIST to develop voluntary safety standards for open-weight models, including reproducible evaluations, disclosed safeguard limitations, and documented release decisions. It would judge releases partly by the additional risk they create relative to models already available, making the choice of comparison a consequential part of the safety assessment. This is a developer’s policy proposal, not an adopted NIST standard.",
+      "question": "Should an AI release be considered acceptable because comparable risky capabilities are already available, or should it also have to meet an absolute safety threshold?",
+      "sources": [
+        {
+          "title": "Why NIST should develop guidance for open-weight model safety",
+          "url": "https://reflection.ai/blog/why-nist-should-develop-guidance-for-open-weight-model-safety"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-11-28-uk-superintelligence-bill",
       "date": "2026-11-28",
       "title": "UK bill proposes prohibitions on runaway AI capabilities",
