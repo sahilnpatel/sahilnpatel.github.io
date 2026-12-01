@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-01-frontier-development-limits",
+      "date": "2026-12-01",
+      "title": "Amodei proposes limits on AI-assisted model development",
+      "summary": "In “We Must Pace the Frontier, Part 2,” published on his website November 30, 2026, Dario Amodei proposes mandatory independent testing, embedded evaluators, and a 60–90-day waiting period before stronger models help develop successors. He says Anthropic delayed its next model’s pretraining by at least six weeks and is experimenting with a shorter, 14-day waiting period. The proposal would extend oversight to internal development, not just public releases; it is not enacted law.",
+      "question": "What evidence should determine when a new model may safely be used to develop its successor?",
+      "sources": [
+        {
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-11-30-open-weight-safety-standards",
       "date": "2026-11-30",
       "title": "Reflection proposes NIST standards for open-weight AI",
