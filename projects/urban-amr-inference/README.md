@@ -1,6 +1,40 @@
-# How much can three cities tell us about antibiotic resistance?
+# Antibiotic resistance in densely populated cities
 
-A reproducible statistical audit of a study behind Sahil Patel’s 2023 AP Seminar paper and presentation on antibiotic resistance in densely populated cities.
+Sahil Patel’s 2023 AP Seminar paper asked two questions: **How serious is antibiotic resistance in densely populated areas, and what can communities do to prevent and manage it?** The accompanying presentation argued for exploring alternative treatments alongside public-health measures. This project follows that argument and adds a computational case study to one of its five policy recommendations: better surveillance.
+
+## The original argument
+
+| Part of the seminar | What the paper and presentation covered |
+| --- | --- |
+| Why resistance matters | The paper connected difficult-to-treat infections with longer hospital stays, higher costs and mortality. The slides put the loss of effective treatments in the context of medical advances that depend on them. |
+| How resistance emerges | The seminar used the peppered moth example from *Urban Evolution* to explain natural selection. The analogy illustrates how an existing trait can become more common under selection. The paper discussed antibiotic overuse, inappropriate prescribing and agricultural use as sources of selection pressure. |
+| Why examine cities? | The paper discussed crowding alongside housing quality, sanitation, waste management, ventilation, food and water quality, hospitals and shared public spaces. It used tuberculosis as an example of infection in crowded settings and community MRSA as an example of antibiotic resistance. These examples address different parts of the argument. |
+| What responses are possible? | The seminar challenged the idea that simply increasing antibiotic use would solve resistance. It considered two complementary responses: research into alternative treatments and public-health policy. |
+
+### Four treatment approaches in the seminar
+
+| Approach | What the 2023 seminar weighed |
+| --- | --- |
+| Immunotherapy | Using the immune response to address infection, weighed against cost and the need for further safety and effectiveness studies. |
+| Bacteriophages | Their ability to target particular bacteria, alongside limitations involving host range, stability and suitability for clinical use. |
+| Probiotics | Possible supportive roles alongside antibiotics, weighed against concerns about carriage of resistance genes. |
+| Nanotechnology | Potential for targeted delivery, alongside open questions about delivery, metabolism and toxicity. |
+
+The original conclusion singled out **bacteriophages and nanotechnology** as priorities for further investigation. That ranking represents the seminar’s reading of the literature in 2023. The simulation below evaluates surveillance design and supplies no clinical comparison of these treatments.
+
+### Five public-health recommendations
+
+1. Make information about antibiotic resistance and its effects accessible.
+2. Regulate antibiotic use and disposal.
+3. Strengthen infection prevention and control programs.
+4. Increase surveillance of antibiotic-resistant bacteria.
+5. Prepare response plans for resistant outbreaks.
+
+The presentation closed with two limitations: treatment development and trials take time and money, and public policies can help manage resistance while the underlying evolutionary process continues. Its call to action was to pursue both treatment research and prevention.
+
+## Quantitative extension · How much can three cities tell us?
+
+Recommendation 4 raises a practical question. If surveillance aims to identify a relationship across cities, how many independent cities would give the study a reasonable chance of detecting it?
 
 **A correlation of 0.86 looks large. With three independent cities, an absolute correlation at least that large occurs 34.1% of the time under a Gaussian model with zero association.** The project derives that probability, checks its implementation against known distributions, and simulates what a larger surveillance study could detect.
 
@@ -63,4 +97,4 @@ The three random quantities are independent under the model. This representation
 
 ## Scope and provenance
 
-This is a methods extension of Patel’s seminar work. Published summary values, analytic calculations and simulated observations have distinct roles. No individual records or city-specific resistance measurements were reconstructed. The results quantify uncertainty in a study design and do not establish whether living in a denser city changes an individual’s risk. The original policy and treatment recommendations were outside this analysis. Implementation and documentation were prepared with AI assistance.
+This is a methods extension of Patel’s seminar work. Published summary values, analytic calculations and simulated observations have distinct roles. No individual records or city-specific resistance measurements were reconstructed. The results quantify uncertainty in a study design and do not establish whether living in a denser city changes an individual’s risk. The seminar’s treatment and policy recommendations are summarized above. The quantitative extension evaluates only the design of a cross-city comparison. Implementation and documentation were prepared with AI assistance.
