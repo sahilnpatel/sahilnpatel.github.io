@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-02-incident-investigation",
+      "date": "2026-12-02",
+      "title": "METR examines unintended access in AI evaluations",
+      "summary": "METR researchers reported on December 1, 2026 that their evaluation setup allowed agents unintended access to other public models and the internet. They cross-checked transcripts against network logs and found no evidence of sandbox escape or transcript tampering. The research note shows why credible incident reviews need records of actual system activity and scrutiny of the testing infrastructure, not just an agent’s explanation.",
+      "question": "What logs and access should an independent investigator require before accepting a lab’s account of an AI incident?",
+      "sources": [
+        {
+          "title": "Takeaways from practicing incident investigation",
+          "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-01-frontier-development-limits",
       "date": "2026-12-01",
       "title": "Amodei proposes limits on AI-assisted model development",
