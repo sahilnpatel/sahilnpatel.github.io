@@ -1,0 +1,7 @@
+{
+  "source": "Bruinsma et al. (2003), abstract, doi:10.1093/jac/dkg072",
+  "sites": 3,
+  "consumption_ddd_per_1000_residents_per_day": {"Newfoundland": 28, "Greece": 29, "Netherlands": 9},
+  "reported_correlation_ranges": {"per_resident": [-0.93, 0.87], "per_area": [0.86, 1.00]},
+  "design": {"sites": [3, 6, 12, 24, 48], "endpoints": 4, "shared_noise_fraction": 0.5, "alternative_rho": 0.5, "alpha": 0.05, "replicates": 5000, "seed": 20261202}
+}
