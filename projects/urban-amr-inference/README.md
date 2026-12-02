@@ -10,6 +10,14 @@ The presentation asked how serious resistance is in dense cities. The paper cite
 
 The cited study compared St Johns, Athens and Groningen. Its abstract gives regional antibiotic consumption in defined daily doses per 1,000 residents per day and ranges of correlations with resistance. The reported range was −0.93 to 0.87 for per-resident consumption and 0.86 to 1.00 for consumption per area. The small set of published inputs is transcribed in [study.json](study.json). [Original study, Bruinsma et al. (2003)](https://pubmed.ncbi.nlm.nih.gov/12562707/)
 
+## How sensitive is the result to the assumed effect?
+
+![Power heatmap across seven site counts and four true correlations](power.svg)
+
+At 24 sites a moderate correlation (ρ = 0.5) was detected in 14,549 of 20,000 draws, or 72.75% (95% Monte Carlo interval 72.12–73.36%). A weaker correlation (ρ = 0.2) was detected in only 3,041 of the same 20,000 draws. Even at 96 sites its detection rate was 49.71%. In the zero-effect row, the observed false-positive rate stayed between 4.89% and 5.23% across all seven designs.
+
+[Download all 28 estimates, rejection counts and Wilson intervals](sensitivity.csv). Each site count uses 20,000 independent draws. The four effect sizes share those draws for paired comparisons. That yields 140,000 independent simulation draws and 560,000 scenario evaluations in the sensitivity analysis. Intervals describe Monte Carlo precision conditional on the assumptions.
+
 ## What changes with more sites?
 
 Each row summarizes 5,000 simulated studies. Power is the probability of detecting a prespecified association when the true site-level correlation is 0.5. The last two columns give the probability of at least one false positive across four correlated outcomes when all four associations are zero.
@@ -38,9 +46,20 @@ From this project directory, using Python 3.10 or newer and its standard library
 ~~~sh
 python3 -m unittest -v
 python3 analysis.py
+python3 sensitivity.py
 ~~~
 
 The script regenerates the CSV and prints the three-site benchmark. The checked-in output used Python 3.12 and the seed in the configuration. To explore sensitivity, edit the site counts, outcome count, shared variance fraction or alternative correlation in the design block and rerun. Use positive integer simulation and outcome counts, at least three sites per design, fractions in [0, 1] and a significance level strictly between zero and one.
+
+## Why two simulation implementations?
+
+The original experiment generates each city observation explicitly, which makes it easy to model four correlated outcomes. The sensitivity analysis exploits the geometry of Pearson correlation to explore a larger grid. After centering an exposure vector measured at n sites, its squared length has a chi-square distribution with n−1 degrees of freedom. Independent Gaussian noise has one component along the exposure and n−2 remaining orthogonal components in the centered space.
+
+If L is the exposure length, Z is the parallel noise, Q is the squared orthogonal noise length and s = √(1−ρ²), the resulting sample correlation is
+
+$$r = \frac{\rho L+sZ}{\sqrt{(\rho L+sZ)^2+s^2Q}}.$$
+
+The three random quantities are independent under the model. This representation needs only three random variates per trial regardless of the number of sites. The code checks the projection implementation against the explicit-city simulator at a shared design point. At 24 sites the two independently seeded implementations gave 73.06% and 72.75% power for ρ = 0.5.
 
 ## Scope and provenance
 
