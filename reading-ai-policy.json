@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-03-ai-cryptography-warning",
+      "date": "2026-12-03",
+      "title": "U.S. agencies warn of AI-related cryptographic advances",
+      "summary": "ONCD, NSA and CISA reported on December 2, 2026 that U.S. AI companies had disclosed discoveries affecting the security of some cryptography currently in use. The agencies assessed that these advances do not pose an immediate, widespread threat, but called for faster infrastructure upgrades and closer coordination with critical sectors. The statement does not identify the affected algorithms or publish the underlying technical evidence.",
+      "question": "How should governments communicate enough about a cryptographic vulnerability to prompt upgrades without enabling exploitation?",
+      "sources": [
+        {
+          "title": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-02-incident-investigation",
       "date": "2026-12-02",
       "title": "METR examines unintended access in AI evaluations",
