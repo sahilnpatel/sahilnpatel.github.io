@@ -2,6 +2,23 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-04-safe-ai-draft",
+      "date": "2026-12-04",
+      "title": "SAFE AI draft would separate auditors from developer funding",
+      "summary": "Representatives Jacobs, Maloy and Beyer released the SAFE AI Act discussion draft on December 2, 2026, according to Rep. Beyer’s office. It would require enforceable safety frameworks and government-supervised evaluations, with CAISI assigning independent evaluators and developers barred from paying them directly. These provisions address the conflict of interest when companies choose and fund their own safety reviewers; the draft is a proposal, not law.",
+      "question": "Who should select and pay AI safety auditors so that a negative finding cannot cost them their next contract?",
+      "sources": [
+        {
+          "title": "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation",
+          "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319"
+        },
+        {
+          "title": "SAFE AI Act discussion draft",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-03-ai-cryptography-warning",
       "date": "2026-12-03",
       "title": "U.S. agencies warn of AI-related cryptographic advances",
