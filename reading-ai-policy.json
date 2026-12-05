@@ -15,6 +15,19 @@
       ]
     },
     {
+      "id": "ai-policy-2026-12-05-ditchley-ai-principles",
+      "date": "2026-12-05",
+      "title": "Ditchley publishes voluntary principles for AI governance",
+      "summary": "The Ditchley Foundation’s December 4, 2026 announcement presents the Dumfries House Principles on AI, developed through discussions among technology companies, government, academia and civil society. The voluntary principles emphasize human accountability, caution with frontier systems, environmental responsibility, and fair distribution of AI’s benefits and burdens; they do not prescribe a regulatory system.",
+      "question": "What would make voluntary AI principles meaningful when organizations face pressure to move quickly?",
+      "sources": [
+        {
+          "title": "Ditchley launches the Dumfries House Principles on AI",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-04-safe-ai-draft",
       "date": "2026-12-04",
       "title": "SAFE AI draft would separate auditors from developer funding",
