@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-05-health-ai-certification",
+      "date": "2026-12-05",
+      "title": "Health IT certification will drop AI transparency requirements",
+      "summary": "Wilson Sonsini’s December 4, 2026 analysis explains how the final HTI-5 rule removes source-information and risk-management requirements for certain clinical decision-support tools in certified health IT. The rule was published October 28, with these changes taking effect December 28; it is finalized, not a proposal. Hospitals evaluating these tools will need to consider what evidence to request from vendors when certification no longer requires those disclosures.",
+      "question": "What evidence about training data, patient-group performance and ongoing monitoring should hospitals require before buying a clinical AI tool?",
+      "sources": [
+        {
+          "title": "Certification Rollback: What HTI-5 Means for Health IT and AI Developers",
+          "url": "https://www.wsgr.com/en/insights/certification-rollback-what-hti-5-means-for-health-it-and-ai-developers.html"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-04-safe-ai-draft",
       "date": "2026-12-04",
       "title": "SAFE AI draft would separate auditors from developer funding",
