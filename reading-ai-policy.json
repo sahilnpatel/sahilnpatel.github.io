@@ -15,6 +15,32 @@
       ]
     },
     {
+      "id": "ai-policy-2026-12-06-openai-anthropic-cryptography",
+      "date": "2026-12-06",
+      "title": "OpenAI and Anthropic report cryptography safeguards",
+      "summary": "OpenAI and Anthropic’s December 5, 2026 statement says unreleased models found weaknesses in some existing internet cryptography, while NIST’s post-quantum standards remain unaffected and there is no immediate public threat. The companies report restricting access, strengthening safeguards and accelerating migration to post-quantum cryptography; they withhold methods and exact discovery timelines, so the claims cannot be independently assessed from the statement alone.",
+      "question": "How should developers and governments communicate serious cryptographic findings while protecting defenders and avoiding disclosure that could enable attacks?",
+      "sources": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-06-biosecurity-modernization",
+      "date": "2026-12-06",
+      "title": "Coalition urges Congress to pass biosecurity modernization bill",
+      "summary": "The Johns Hopkins Center for Health Security reported December 3, 2026 that biotechnology companies, researchers and advocacy groups urged Congress to pass the Biosecurity Modernization and Innovation Act. The announcement describes proposed screening requirements for synthetic-nucleic-acid providers; it is an advocacy appeal about legislation, not evidence that the bill has passed.",
+      "question": "How should policymakers strengthen biosecurity safeguards while preserving legitimate scientific research and innovation?",
+      "sources": [
+        {
+          "title": "Leading Organizations Urge Congress to Pass the Biosecurity Modernization and Innovation Act (BMIA)",
+          "url": "https://centerforhealthsecurity.org/leading-organizations-urge-congress-to-pass-the-bmia"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-05-health-ai-certification",
       "date": "2026-12-05",
       "title": "Health IT certification will drop AI transparency requirements",
