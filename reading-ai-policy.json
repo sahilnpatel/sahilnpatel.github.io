@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-06-mi6-ai-safeguards",
+      "date": "2026-12-06",
+      "title": "MI6 chief calls for independent AI testing and crisis hotlines",
+      "summary": "In a speech published by GOV.UK on December 5, 2026, MI6 chief Blaise Metreweli urged developers to give independent evaluators access before releasing advanced models, support cyber defenders and retain human accountability. She called for cooperation with China on crisis hotlines, incident reporting and evaluations. These are policy recommendations, not an enacted agreement, and identify practical areas for cooperation despite national-security rivalry.",
+      "question": "What information should countries share through an AI crisis hotline without exposing sensitive capabilities or enabling attacks?",
+      "sources": [
+        {
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-05-health-ai-certification",
       "date": "2026-12-05",
       "title": "Health IT certification will drop AI transparency requirements",
