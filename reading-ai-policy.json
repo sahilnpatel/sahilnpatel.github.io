@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-07-slotkin-pause-proposal",
+      "date": "2026-12-07",
+      "title": "Slotkin calls for an AI development pause",
+      "summary": "TIME reported on December 7, 2026 that Senator Elissa Slotkin urged pauses on advanced AI development, new data centers and powerful chip exports to China. These are proposals, not enacted restrictions.",
+      "question": "What measurable safety conditions would justify ending a pause on advanced AI development?",
+      "sources": [
+        {
+          "title": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
+          "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-06-mi6-ai-safeguards",
       "date": "2026-12-06",
       "title": "MI6 chief calls for independent AI testing and crisis hotlines",
