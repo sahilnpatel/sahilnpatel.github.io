@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-08-california-compute-controls",
+      "date": "2026-12-08",
+      "title": "California proposal targets AI-assisted model development",
+      "summary": "Senator Josh Becker’s office announced the Keeping Human Control of AI Act on December 7, 2026. The proposal would require verified monthly reports on large frontier developers’ computing allocations and empower CalOES to limit AI research computing, delay internal model deployment and require resources for risk mitigation. Interventions would need specified findings and ongoing review, and would end when their justification no longer applies; the proposal is not enacted law.",
+      "question": "What evidence should justify restricting AI-assisted research, and what evidence should be required to lift that restriction?",
+      "sources": [
+        {
+          "title": "Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation",
+          "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-07-slotkin-pause-proposal",
       "date": "2026-12-07",
       "title": "Slotkin calls for an AI development pause",
