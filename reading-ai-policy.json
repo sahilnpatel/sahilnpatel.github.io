@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-09-clinical-ai-accountability",
+      "date": "2026-12-09",
+      "title": "Medical boards propose accountability for clinical AI",
+      "summary": "The Federation of State Medical Boards published draft recommendations on December 8, 2026 proposing task-specific testing, supervised use and independent evaluation before clinical AI enters a shared national registry. Deploying organizations and named licensed clinicians would answer for use and supervision, giving patients an identifiable party to contact when something goes wrong. The draft is open for comment through February 3, 2027 and is not adopted FSMB policy or law.",
+      "question": "What authority and access would a supervising clinician need to be meaningfully accountable for an autonomous AI tool?",
+      "sources": [
+        {
+          "title": "FSMB Workgroup on the Regulation of Artificial Intelligence in the Practice of Medicine Releases Draft Preliminary Recommendations for Public Comment",
+          "url": "https://www.fsmb.org/advocacy/news-releases/fsmb-workgroup-on-the-regulation-of-artificial-intelligence-in-the-practice-of-medicine-releases-draft-preliminary-recommendations-for-public-comment"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-08-california-compute-controls",
       "date": "2026-12-08",
       "title": "California proposal targets AI-assisted model development",
