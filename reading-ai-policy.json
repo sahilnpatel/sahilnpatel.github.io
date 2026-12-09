@@ -15,6 +15,19 @@
       ]
     },
     {
+      "id": "ai-policy-2026-12-09-microsoft-ai-safety-legislation",
+      "date": "2026-12-09",
+      "title": "Microsoft calls for stronger frontier-AI safety laws",
+      "summary": "Microsoft President Brad Smith’s December 8, 2026 proposal urges Congress to adopt legal limits for the most dangerous AI capabilities, government evaluations for advanced frontier models, incident preparedness, cloud accountability and international cooperation. It is corporate policy advocacy seeking legislation in 2027, not an enacted federal requirement.",
+      "question": "Where should mandatory frontier-AI evaluation begin, and how can rules protect the public without making compliance affordable only for the largest firms?",
+      "sources": [
+        {
+          "title": "AI safety can’t wait—We need bold action now to protect the public",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-07-slotkin-pause-proposal",
       "date": "2026-12-07",
       "title": "Slotkin calls for an AI development pause",
