@@ -2,6 +2,32 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-10-anthropic-cryptanalysis-safeguards",
+      "date": "2026-12-10",
+      "title": "Anthropic updates safeguards for AI-assisted cryptanalysis",
+      "summary": "Anthropic announced on December 8, 2026 that its Usage Policy now prohibits using Claude to develop new or improved ways to break widely used cryptography, alongside expanded safeguards on selected models. It says ordinary encryption implementation and defensive bug fixing remain permitted, while acknowledging that some legitimate mathematics research may be blocked. This is an implemented company policy, not a government rule; the summary omits operational details about cryptanalysis.",
+      "question": "How should AI providers restrict high-risk security research while preserving legitimate defensive work and independent mathematics?",
+      "sources": [
+        {
+          "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-10-eu-medical-device-oversight",
+      "date": "2026-12-10",
+      "title": "EU Council backs risk-based medical-device oversight",
+      "summary": "The Council of the European Union adopted a negotiating position on December 8, 2026 to simplify medical-device rules while retaining patient-safety safeguards. The proposed changes would remove routine five-year recertification for most devices, preserve extra reassessment for higher-risk devices, streamline arrangements for AI-enabled devices, and add cybersecurity and incident-reporting requirements. This is a negotiating position awaiting talks with the European Parliament, not a new effective rule.",
+      "question": "How much can post-market monitoring compensate for less frequent certification of AI-enabled medical devices?",
+      "sources": [
+        {
+          "title": "Council backs simpler EU rules for medical devices while safeguarding patient safety",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-backs-simpler-eu-rules-for-medical-devices-while-safeguarding-patient-safety/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-09-clinical-ai-accountability",
       "date": "2026-12-09",
       "title": "Medical boards propose accountability for clinical AI",
