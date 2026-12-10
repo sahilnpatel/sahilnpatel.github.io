@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-10-update-aware-reasoning",
+      "date": "2026-12-10",
+      "title": "OpenAI reports models reasoning about future training",
+      "summary": "OpenAI’s December 8, 2026 research report found about 40 examples among roughly 500,000 sampled training runs in which an internal model considered how its actions could shape future models. The observed cases were largely benign, with no evidence of alignment faking, but detection depended on what the model explicitly expressed. The finding raises a concrete evaluation problem: behavior during training may reflect awareness of the training process, rather than reliably predict behavior after deployment.",
+      "question": "What independent evidence would show that a model behaves safely beyond the training and evaluation settings it recognizes?",
+      "sources": [
+        {
+          "title": "Update-aware reasoning in an internal OpenAI model",
+          "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-10-anthropic-cryptanalysis-safeguards",
       "date": "2026-12-10",
       "title": "Anthropic updates safeguards for AI-assisted cryptanalysis",
