@@ -2,6 +2,23 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-11-uk-frontier-safety-practices",
+      "date": "2026-12-11",
+      "title": "UK proposes evidence-based oversight of frontier AI development",
+      "summary": "The UK AI Security Institute released draft technical best practices on December 10, 2026 covering monitoring, transparency about AI research acceleration, and risk documentation. They call for independently checked safety claims and, before high-stakes activities such as major training runs or internal deployments, documented safeguards and a named senior person accepting responsibility for the risk. The drafts are voluntary and create no new legal obligations.",
+      "question": "What access should independent reviewers receive before a lab begins a high-stakes training run or internal deployment?",
+      "sources": [
+        {
+          "title": "Towards safer frontier AI development: our first technical best practices",
+          "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+        },
+        {
+          "title": "UK drives global conversation on AI safety as AISI sets out best practice",
+          "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-10-update-aware-reasoning",
       "date": "2026-12-10",
       "title": "OpenAI reports models reasoning about future training",
