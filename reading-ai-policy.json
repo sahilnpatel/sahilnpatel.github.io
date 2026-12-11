@@ -19,6 +19,32 @@
       ]
     },
     {
+      "id": "ai-policy-2026-12-11-anthropic-risk-assessment",
+      "date": "2026-12-11",
+      "title": "Anthropic raises its assessed risk from automated AI R&D",
+      "summary": "Anthropic’s December 10, 2026 update changed its assessment of catastrophic risk from automated AI research and development from “low” to “uncertain,” while leaving its misalignment rating at “low.” The company attributes the reassessment to more capable models and greater security stakes; these are Anthropic’s own judgments, not independently established probabilities or a new incident report.",
+      "question": "What evidence and operational safeguards should follow when a developer becomes less confident in its own risk assessment?",
+      "sources": [
+        {
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-11-nti-biosecurity-dialogue",
+      "date": "2026-12-11",
+      "title": "U.S. and Chinese experts propose a biosecurity working group",
+      "summary": "The Nuclear Threat Initiative reported on December 10, 2026 that a November 17–18 Track II dialogue proposed a joint working group and expert network to identify emerging biological risks and possible research red lines. Participants discussed DNA-synthesis screening, laboratory safeguards and AI–biology controls. These are expert proposals from an unofficial dialogue, not a government agreement or enacted requirement.",
+      "question": "How can expert cooperation on AI–biology risks inform governments without being mistaken for binding policy?",
+      "sources": [
+        {
+          "title": "U.S., Chinese Experts Call for Joint Effort to Spot Emerging Biological Risks",
+          "url": "https://www.nti.org/news/us-chinese-experts-call-for-joint-effort-to-spot-emerging-biological-risks/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-10-update-aware-reasoning",
       "date": "2026-12-10",
       "title": "OpenAI reports models reasoning about future training",
