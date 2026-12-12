@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-12-california-ai-readiness",
+      "date": "2026-12-12",
+      "title": "California orders preparations for stronger AI oversight",
+      "summary": "California Governor Gavin Newsom issued Executive Order N-16-26 on December 11, 2026, directing agencies to draft AI research metrics and emergency shutdown guidance for potential future legislation. It also orders work on stronger encryption and hiring technical staff, addressing the practical capacity needed to enforce AI safeguards. The order takes action within government; the proposed disclosure requirements and shutdown regime still require authorizing legislation.",
+      "question": "What technical evidence and staffing would a government need before it could order a safe, effective shutdown of an AI system?",
+      "sources": [
+        {
+          "title": "Executive Order N-16-26",
+          "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-11-uk-frontier-safety-practices",
       "date": "2026-12-11",
       "title": "UK proposes evidence-based oversight of frontier AI development",
