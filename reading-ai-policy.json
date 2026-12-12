@@ -2,6 +2,32 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-12-safe-adoption-fundamentals",
+      "date": "2026-12-12",
+      "title": "Safe AI adoption depends on permissions and interruption",
+      "summary": "Atlantic Council analysis published December 11, 2026 argues that faster AI-assisted vulnerability discovery can overwhelm organizations that cannot safely deploy the resulting fixes. It recommends distinct identities and limited permissions for AI agents, monitoring, and the ability to interrupt unexpected behavior. This is policy analysis and recommendations, not newly adopted requirements.",
+      "question": "For healthcare AI, what permissions, monitoring and interruption evidence should be required before an agent can change production systems?",
+      "sources": [
+        {
+          "title": "AI safety must start with getting ‘safe adoption’ fundamentals right",
+          "url": "https://www.atlanticcouncil.org/dispatches/ai-safety-must-start-with-getting-safe-adoption-fundamentals-right/"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-12-nspm-19-cybersecurity",
+      "date": "2026-12-12",
+      "title": "White House directs agencies to inventory internet-facing systems",
+      "summary": "The White House issued NSPM-19 on December 11, 2026, directing federal civilian agencies to inventory internet-facing systems within 30 days and assess their risks within 90 days, using advanced AI tools where authorized, appropriate and effective. It also directs review of federal funding programs and, where legally permitted, conditioning funding on minimum cybersecurity practices. These are executive instructions with implementation deadlines, not a proposed bill.",
+      "question": "What evidence should agencies produce to show that an AI-assisted inventory and risk assessment actually reduces exposure rather than creating a new source of error?",
+      "sources": [
+        {
+          "title": "National Security Presidential Memorandum/NSPM-19",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-12-california-ai-readiness",
       "date": "2026-12-12",
       "title": "California orders preparations for stronger AI oversight",
