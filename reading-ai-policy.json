@@ -15,19 +15,6 @@
       ]
     },
     {
-      "id": "ai-policy-2026-12-13-frontier-model-forum-oversight",
-      "date": "2026-12-13",
-      "title": "Who checks the Frontier Model Forum’s safety standards?",
-      "summary": "Tech Policy Press analysis published December 10, 2026 examines the industry-funded Frontier Model Forum’s work on standards for meeting voluntary White House safety commitments. Interviewed researchers recognize that developers hold essential technical knowledge, but question whether outside participants have meaningful authority over resulting standards. The article distinguishes the benefits of industry coordination from conflict-of-interest concerns; it does not establish that the forum has engaged in collusion. These are voluntary arrangements, not enacted safety requirements.",
-      "question": "Who should have final authority over safety standards when the companies funding evaluations also hold most of the technical evidence?",
-      "sources": [
-        {
-          "title": "The Frontier Model Forum Is Writing AI’s Safety Rules. Who Checks Its Work?",
-          "url": "https://techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work/"
-        }
-      ]
-    },
-    {
       "id": "ai-policy-2026-12-13-independent-safety-standards",
       "date": "2026-12-13",
       "title": "Who decides what counts as an adequate AI safety audit?",
