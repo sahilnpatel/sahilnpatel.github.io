@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-13-independent-safety-standards",
+      "date": "2026-12-13",
+      "title": "Who decides what counts as an adequate AI safety audit?",
+      "summary": "Tech Policy Press’s December 10, 2026 analysis examines the Frontier Model Forum’s role in defining how companies meet voluntary White House safety commitments. Researchers interviewed distinguish industry’s valuable technical expertise from independent decision-making power over standards and audits. The article highlights a practical oversight question: an external evaluator may still be applying criteria shaped by the companies being evaluated.",
+      "question": "Who should have final authority over safety standards when the companies funding evaluations also hold most of the technical evidence?",
+      "sources": [
+        {
+          "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?",
+          "url": "https://www.techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-12-safe-adoption-fundamentals",
       "date": "2026-12-12",
       "title": "Safe AI adoption depends on permissions and interruption",
