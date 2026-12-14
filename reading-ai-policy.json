@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-14-g20-ai-diplomacy",
+      "date": "2026-12-14",
+      "title": "G20 faces uncertain prospects for an AI safety agreement",
+      "summary": "POLITICO reported December 14, 2026 that diplomats and safety advocates expect no U.S.–China AI safety deal at this week’s G20. That is a forecast, not a summit outcome; it raises questions about what other governments can accomplish without both countries.",
+      "question": "What AI safety agreements could other countries implement effectively without U.S. and Chinese participation?",
+      "sources": [
+        {
+          "title": "The world stops waiting for a US-China AI deal",
+          "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-13-white-house-industry-ai-safety-group",
       "date": "2026-12-13",
       "title": "White House weighs an industry-backed AI safety group",
