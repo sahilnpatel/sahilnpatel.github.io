@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-14-ai-crackdown-advocacy",
+      "date": "2026-12-14",
+      "title": "House Democrats face early pressure for an AI crackdown",
+      "summary": "Axios reported December 14, 2026 that Guardrails Alliance is launching a $600,000 advertising campaign in five congressional districts and Washington, D.C., urging a freeze on AI development until Congress passes safeguards. This is an advocacy demand, not an enacted restriction; campaign spending demonstrates organized pressure, not public consensus or evidence that a freeze would work.",
+      "question": "What evidence should distinguish organized advocacy for an AI development freeze from a policy mechanism likely to improve safety?",
+      "sources": [
+        {
+          "title": "Scoop: House Dems hit with early pressure for AI crackdown",
+          "url": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-14-g20-ai-diplomacy",
       "date": "2026-12-14",
       "title": "G20 faces uncertain prospects for an AI safety agreement",
