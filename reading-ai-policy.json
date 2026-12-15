@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-15-hospital-ai-monitoring",
+      "date": "2026-12-15",
+      "title": "Who pays to catch clinical AI failures?",
+      "summary": "STAT reported on December 14, 2026 that Parkland Health caught a faulty model update and use of an adult-tested tool on a child through ongoing AI monitoring. Its oversight relies on philanthropic support, raising a practical question for hospitals with fewer resources: who pays for the staff and infrastructure needed to detect these failures?",
+      "question": "Should developers fund shared clinical AI monitoring, or should public funding help hospitals build their own independent oversight?",
+      "sources": [
+        {
+          "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+          "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-14-ai-crackdown-advocacy",
       "date": "2026-12-14",
       "title": "House Democrats face early pressure for an AI crackdown",
