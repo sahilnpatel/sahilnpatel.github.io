@@ -2,6 +2,32 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-16-g20-doral-declaration",
+      "date": "2026-12-16",
+      "title": "G20 Doral Declaration favors voluntary, risk-based AI cooperation",
+      "summary": "The European Council’s published Doral Declaration, endorsed December 15, 2026, supports safe AI deployment and cybersecurity cooperation while emphasizing national policymaking and voluntary international cooperation. Its innovation section favors sector-specific, risk-based approaches and new regulation only where existing frameworks are insufficient. It establishes no shared AI regulator or binding global safety regime.",
+      "question": "What can voluntary international AI cooperation accomplish when implementation and enforcement remain national?",
+      "sources": [
+        {
+          "title": "G20 summit – Doral Declaration – Miami, United States, 14–15 December 2026",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/pdf/"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-16-healthcare-ai-sandboxes",
+      "date": "2026-12-16",
+      "title": "AMA outlines safeguards for healthcare AI regulatory sandboxes",
+      "summary": "The American Medical Association published six core elements for healthcare AI regulatory sandboxes on December 15, 2026: defined oversight, accountable governance involving physicians and patients, risk-proportionate evidence, non-waivable patient protections, continuous monitoring with independent evaluation and intervention authority, and clear exit pathways with transparency. These are professional-association recommendations, not binding regulations.",
+      "question": "What evidence and intervention authority should a clinical AI sandbox require before allowing a tool to affect patient care?",
+      "sources": [
+        {
+          "title": "AMA establishes core elements for healthcare AI regulatory sandboxes",
+          "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-establishes-core-elements-healthcare-ai-regulatory-sandboxes"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-16-embedded-evaluators",
       "date": "2026-12-16",
       "title": "Anthropic proposes mandatory evaluators inside AI labs",
