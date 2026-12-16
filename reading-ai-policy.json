@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-16-embedded-evaluators",
+      "date": "2026-12-16",
+      "title": "Anthropic proposes mandatory evaluators inside AI labs",
+      "summary": "Anthropic’s December 15, 2026 proposal calls for laws giving independent evaluators access to internal models, records and staff, with public reporting rights. It would let governments seek restrictions when evidence shows catastrophic risk, connecting outside scrutiny to enforcement. These are proposed legal requirements, not enacted rules.",
+      "question": "Who should choose and fund embedded evaluators so they can challenge a developer without losing access or income?",
+      "sources": [
+        {
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-15-hospital-ai-monitoring",
       "date": "2026-12-15",
       "title": "Who pays to catch clinical AI failures?",
