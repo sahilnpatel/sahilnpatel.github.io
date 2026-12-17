@@ -2,6 +2,32 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-17-ai-bill-of-rights",
+      "date": "2026-12-17",
+      "title": "House Democrats release an AI Bill of Rights",
+      "summary": "The House Democratic Commission on AI and the Innovation Economy released principles on December 16, 2026 intended to guide the next congressional agenda, including mandatory independent safety testing for advanced models and limits on using personal information to tailor individual prices. A resolution vote is planned early in the new Congress; the framework creates no enforceable rights or requirements by itself.",
+      "question": "Which proposed AI rights should become enforceable duties, and what evidence should Congress require before imposing them?",
+      "sources": [
+        {
+          "title": "Speaker-Designate Jeffries, House Democratic Commission on AI and the Innovation Economy Release AI Bill of Rights",
+          "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-17-ftc-google-gemini-children",
+      "date": "2026-12-17",
+      "title": "FTC proposes $1 billion Google Gemini children’s-privacy settlement",
+      "summary": "The FTC announced December 16, 2026 that Google will pay a record $1 billion to settle allegations that Gemini and Gemini-powered Search were turned on by default for children without adequate parental notice or consent. The proposed order would require controls, deletion of covered information and a non-chatbot search option; it becomes enforceable when approved and signed by a federal judge. These are agency allegations and a proposed settlement, not a final court finding.",
+      "question": "What evidence should regulators require before an AI service is enabled for children, and who should verify that parental controls work in practice?",
+      "sources": [
+        {
+          "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges It Violated Children’s Privacy Law",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-17-state-safety-lawsuit",
       "date": "2026-12-17",
       "title": "Four states seek court-supervised AI safety checks",
