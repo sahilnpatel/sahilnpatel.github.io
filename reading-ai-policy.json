@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-17-state-safety-lawsuit",
+      "date": "2026-12-17",
+      "title": "Four states seek court-supervised AI safety checks",
+      "summary": "The Rhode Island Attorney General’s Office announced on December 16, 2026 that four states sued major AI developers and sought a pause on new high-risk model training and release until independent safety verification. They request court-approved, company-funded monitors with access to systems and staff, moving the oversight debate into litigation. These are requested remedies and allegations, not a court-ordered pause or findings of liability.",
+      "question": "What evidence should a court require before restricting model development, and how should it define which models are covered?",
+      "sources": [
+        {
+          "title": "Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-16-g20-doral-declaration",
       "date": "2026-12-16",
       "title": "G20 Doral Declaration favors voluntary, risk-based AI cooperation",
