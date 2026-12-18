@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-18-evaluator-access",
+      "date": "2026-12-18",
+      "title": "Who gets access to evaluate frontier AI?",
+      "summary": "Hugging Face’s December 17, 2026 mapping of 72 evaluation organizations found 31 with documented pre-release or embedded access, 25 headquartered in the United States or United Kingdom. Access was much rarer among groups focused on consumer safety, fairness and regional contexts, raising questions about which risks receive scrutiny before deployment. The mapping covers publicly documented relationships, so it cannot establish that undisclosed access is absent.",
+      "question": "Should evaluation requirements specify the range of expertise represented, as well as evaluator independence?",
+      "sources": [
+        {
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-17-ai-bill-of-rights",
       "date": "2026-12-17",
       "title": "House Democrats release an AI Bill of Rights",
