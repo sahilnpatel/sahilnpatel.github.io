@@ -2,6 +2,32 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-18-openai-crypto-policy",
+      "date": "2026-12-18",
+      "title": "OpenAI adds a cryptography-attack restriction to its usage policy",
+      "summary": "OpenAI’s usage-policy changelog says a new provision effective December 17, 2026 prohibits using its services to develop or improve attacks on cryptography widely used to protect real-world systems, including mathematical work that directly and materially advances such attacks. The restriction is a company usage rule, not legislation, and the policy distinguishes it from explaining published work, designing new cryptographic schemes, or unrelated mathematics.",
+      "question": "How should an AI provider distinguish dangerous cryptanalysis capability development from legitimate mathematical and defensive security research?",
+      "sources": [
+        {
+          "title": "Usage policies: new cryptography restriction",
+          "url": "https://openai.com/policies/usage-policies/"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-18-reverse-acquihire-hsr",
+      "date": "2026-12-18",
+      "title": "DOJ and FTC clarify reporting requirements for reverse acquihires",
+      "summary": "The Justice Department and Federal Trade Commission’s December 17, 2026 joint statement says a transaction pairing technology licensing with key-employee transfers can be an asset acquisition requiring advance HSR notification and a waiting period when statutory thresholds are met. This is an agency policy statement interpreting existing law, not a new statute or blanket prohibition; reportability depends on the transaction’s features and thresholds.",
+      "question": "When AI companies transfer technology and talent without a conventional merger, what evidence should determine whether competition regulators must review the deal?",
+      "sources": [
+        {
+          "title": "Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires",
+          "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-18-evaluator-access",
       "date": "2026-12-18",
       "title": "Who gets access to evaluate frontier AI?",
