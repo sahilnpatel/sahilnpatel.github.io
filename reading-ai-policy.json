@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-19-ai-research-restrictions",
+      "date": "2026-12-19",
+      "title": "Anthropic restricts AI research on its next Opus model",
+      "summary": "Anthropic announced on December 18, 2026 that its next Opus model will block LLM pretraining research, while its internal research models remain exempt. The company says it can contain and evaluate discoveries made internally more effectively than those made by customers. These are voluntary company safeguards; its call for mandatory waiting periods and government authority to halt training or releases is a legislative proposal.",
+      "question": "What independent evidence should justify letting a developer retain research capabilities that it considers too risky to give customers?",
+      "sources": [
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-18-openai-crypto-policy",
       "date": "2026-12-18",
       "title": "OpenAI adds a cryptography-attack restriction to its usage policy",
