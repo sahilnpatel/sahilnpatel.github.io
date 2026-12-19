@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-19-claude-conjectures",
+      "date": "2026-12-19",
+      "title": "Anthropic opens a catalog of Claude-generated biological conjectures",
+      "summary": "Anthropic’s December 17, 2026 announcement shares an open catalog of AI-generated biological conjectures and offers up to $100 million in grants for scientists to test them. The ideas are candidate findings awaiting experimental validation, not established discoveries or medical applications; participating labs control their experiments and results, with Anthropic asking them to publish findings including unsuccessful results.",
+      "question": "What independent evidence and publication practices should determine when an AI-generated biological conjecture becomes credible scientific knowledge?",
+      "sources": [
+        {
+          "title": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-19-ai-research-restrictions",
       "date": "2026-12-19",
       "title": "Anthropic restricts AI research on its next Opus model",
