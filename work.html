@@ -21,22 +21,13 @@
 .work-entry .credit {font-size:.875rem; line-height:1.55; color:var(--muted); text-wrap:pretty}
 .work-entry a {display:inline-block; margin-top:.7rem; color:#0965ad; font:500 .9rem/1.6 var(--font-body)}
 .work-entry a:hover {text-decoration:underline; text-underline-offset:4px}
-.work-entry dl {margin:.8rem 0 0; font-size:.94rem; line-height:1.45}
-.work-entry dl div {
-  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline;
-  gap:1.25rem; padding:.36rem 0; border-top:1px solid var(--line)
-}
-.work-entry dl div:last-child {padding-bottom:0}
-.work-entry dt {color:#354f69; text-wrap:pretty}
-.work-entry dd {margin:0; text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
-.work-entry strong, .work-entry dd {font-weight:700; color:#124a78}
+.work-entry p + p {margin-top:.65rem}
+.work-entry strong {font-weight:700; color:#124a78}
 .work-entry .note {margin-top:.75rem; font-size:.91rem; color:#465e75}
 @media(max-width:740px) {
   .work-entry {grid-template-columns:1fr; gap:.95rem; padding:1.65rem 0}
   .work-entry h3 {margin-bottom:.4rem; font-size:1.45rem}
   .work-entry p {font-size:1rem}
-  .work-entry dl {font-size:.89rem}
-  .work-entry dl div {gap:.8rem; padding:.46rem 0}
   .work-entry a {margin-top:.45rem}
   .work-heading h1 {font-size:clamp(2.1rem,9vw,3rem); letter-spacing:-.04em}
 }
@@ -51,13 +42,8 @@
     <a href="https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue10/IJHSR_2026_810_1.pdf" target="_blank" rel="noopener noreferrer">Read the paper <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Analyzed non-small cell lung cancer data in R and proposed a regulatory pathway linking circFNDC3B, miR-885-3p and MCM5. Higher MCM5 expression was associated with <strong>shorter overall survival</strong>. Gene set analysis linked MCM5 to Ras signaling and insulin-like growth factor transport.</p>
-    <dl>
-      <div><dt>TCGA lung tissue samples analyzed</dt><dd>1,129</dd></div>
-      <div><dt>Gene sets tested</dt><dd>22</dd></div>
-      <div><dt>miR-885-3p and MCM5 correlation</dt><dd><i>r</i> = −0.281</dd></div>
-      <div><dt>Survival by MCM5 expression level</dt><dd><i>p</i> = 0.0018</dd></div>
-    </dl>
+    <p>Analyzed <strong>1,129</strong> lung tissue samples from The Cancer Genome Atlas in R and proposed a pathway linking circFNDC3B, miR-885-3p and MCM5 in non-small cell lung cancer. Analysis of <strong>22</strong> gene sets linked MCM5 to Ras signaling and insulin-like growth factor transport.</p>
+    <p>Higher MCM5 expression correlated with lower miR-885-3p expression (<i>r</i> = <strong>−0.281</strong>) and was associated with <strong>shorter overall survival</strong> (<i>p</i> = <strong>0.0018</strong>).</p>
     <p class="note">Long Island Science and Engineering Fair finalist.</p>
   </div>
 </article>
@@ -68,13 +54,8 @@
     <a href="cshl-project-board.pdf" target="_blank" rel="noopener noreferrer">View poster <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Captured the first live images of <i>let-7</i> transcription in the <i>C. elegans</i> strain developed for this study. Measured a higher signal-to-noise ratio for <i>let-7</i> than for <i>lin-4</i>. Balanced reporter expression to <strong>reduce background fluorescence</strong>.</p>
-    <dl>
-      <div><dt>Reporter strains generated and validated</dt><dd>6</dd></div>
-      <div><dt>Nuclei analyzed for <i>let-7</i> transcription</dt><dd>114</dd></div>
-      <div><dt>Signal-to-noise ratio, <i>let-7</i> vs. <i>lin-4</i></dt><dd>Cohen’s <i>d</i> = 2.50</dd></div>
-      <div><dt>Signal-to-noise gain with balanced dMCP-GFP</dt><dd>Cohen’s <i>d</i> = 0.87</dd></div>
-    </dl>
+    <p>Developed and validated <strong>6</strong> <i>C. elegans</i> reporter strains. In one of these strains, captured the first live images of <i>let-7</i> transcription and measured the signal in <strong>114</strong> nuclei.</p>
+    <p><i>let-7</i> had a <strong>higher signal-to-noise ratio</strong> than <i>lin-4</i> (Cohen’s <i>d</i> = <strong>2.50</strong>). Balancing dMCP-GFP expression <strong>reduced background fluorescence</strong> and improved the signal-to-noise ratio (Cohen’s <i>d</i> = <strong>0.87</strong>).</p>
   </div>
 </article>
 <article class="work-entry">
@@ -84,11 +65,8 @@
     <a href="hofstra-project-board.pdf" target="_blank" rel="noopener noreferrer">View poster <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Led the student team studying how restraint affects testosterone in common grackles and brown-headed cowbirds. Helped measure testosterone by ELISA and compared levels by sex and species.</p>
-    <dl>
-      <div><dt>Restraint period between blood samples</dt><dd>15 minutes</dd></div>
-      <div><dt><strong>Higher baseline testosterone</strong> in grackles</dt><dd><i>p</i> = 0.0499</dd></div>
-    </dl>
+    <p>Led a student team comparing testosterone levels in common grackles and brown-headed cowbirds before and after <strong>15</strong> minutes of restraint. Helped measure testosterone by ELISA and analyzed differences by sex and species.</p>
+    <p>Grackles had <strong>higher baseline testosterone</strong> than cowbirds (<i>p</i> = <strong>0.0499</strong>).</p>
     <p class="note">Grackle samples were too concentrated to measure the change after restraint reliably.</p>
   </div>
 </article>
@@ -111,11 +89,7 @@
     <a href="https://sahilnpatel.github.io/ostinato/live.html" target="_blank" rel="noopener noreferrer">Open camera demo <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Helped build and test a camera demo that estimates breathing rate from chest motion. When the signal is weak, the system asks the person to raise a hand and checks for a response.</p>
-    <dl>
-      <div><dt>Camera positioning strategies compared</dt><dd>2</dd></div>
-      <div><dt>Simulated visibility and signal conditions</dt><dd>4</dd></div>
-    </dl>
+    <p>Helped build a camera demo that estimates breathing rate from chest motion and checks for a raised hand when the signal is weak. Compared <strong>2</strong> camera positioning strategies across <strong>4</strong> simulated scenarios with varying visibility and signal quality.</p>
     <p class="note">Tested on synthetic video only. Accuracy in people remains unknown.</p>
   </div>
 </article>
@@ -126,10 +100,7 @@
     <a href="https://buzzle-six.vercel.app/" target="_blank" rel="noopener noreferrer">Try Buzzle <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Designed puzzles to track how players learn and apply new rules. Wiring Lab tests circuit logic, Symbol Workshop tests pattern recognition and Robot Replay asks players to apply a rule on a new map.</p>
-    <dl>
-      <div><dt>Playable puzzles</dt><dd>3</dd></div>
-    </dl>
+    <p>Designed <strong>3</strong> puzzles to track how players learn and apply new rules. Players wire circuits in Wiring Lab, recognize patterns in Symbol Workshop and apply a rule to a new map in Robot Replay.</p>
   </div>
 </article>
 </section>
@@ -142,14 +113,7 @@
     <a href="https://www.listentolead.org/" target="_blank" rel="noopener noreferrer">Visit Listen to Lead <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Founded a youth service nonprofit and led recruitment, partnerships and event planning. The team organized a charity 5K, ran food drives and taught technology workshops at senior living communities.</p>
-    <dl>
-      <div><dt>Members</dt><dd>30+</dd></div>
-      <div><dt>Sponsors</dt><dd>15+</dd></div>
-      <div><dt>Service events organized</dt><dd>20+</dd></div>
-      <div><dt>Funds raised by the 5K</dt><dd>$6,000+</dd></div>
-      <div><dt>Food collected</dt><dd>1,000+ lb</dd></div>
-    </dl>
+    <p>Founded a youth service nonprofit and led recruitment, partnerships and event planning. With <strong>30+</strong> members and <strong>15+</strong> sponsors, the team organized <strong>20+</strong> service events, including technology workshops for seniors. A charity 5K raised <strong>$6,000+</strong> and food drives collected <strong>1,000+</strong> pounds of food.</p>
   </div>
 </article>
 <article class="work-entry">
@@ -167,11 +131,7 @@
     <p class="credit">Exchange Ambulance of the Islips<br>Youth squad and ambulance volunteer</p>
   </div>
   <div>
-    <p>Assisted ambulance crews with vital signs, equipment and patient care reports under supervision. Received the Longevity Award.</p>
-    <dl>
-      <div><dt>Volunteer hours across both roles</dt><dd>400+</dd></div>
-      <div><dt>Total time with the agency</dt><dd>3½ years</dd></div>
-    </dl>
+    <p>Assisted ambulance crews with vital signs, equipment and patient care reports under supervision. Logged <strong>400+</strong> volunteer hours over <strong>3½</strong> years across the youth squad and ambulance service. Received the Longevity Award.</p>
   </div>
 </article>
 <article class="work-entry">
@@ -180,11 +140,7 @@
     <p class="credit">Campaign team member · Long Island</p>
   </div>
   <div>
-    <p>Raised funds for blood cancer research and patient support with the Long Island campaign team.</p>
-    <dl>
-      <div><dt>Team fundraising total</dt><dd>$92,374</dd></div>
-      <div><dt>Team ranking on Long Island</dt><dd>2nd</dd></div>
-    </dl>
+    <p>Helped raise funds for blood cancer research and patient support. The team raised <strong>$92,374</strong> and placed <strong>2nd on Long Island</strong>.</p>
   </div>
 </article>
 <article class="work-entry">
@@ -193,11 +149,7 @@
     <p class="credit">Saint Anthony’s High School</p>
   </div>
   <div>
-    <p>Co-led the Science National Honor Society and served as treasurer of both the National Honor Society and the Math Honor Society. Tutored students in biology, chemistry and geometry.</p>
-    <dl>
-      <div><dt>Time as Mock Trial president</dt><dd>3 years</dd></div>
-      <div><dt>School service during senior year</dt><dd>≈300 hours</dd></div>
-    </dl>
+    <p>Led Mock Trial for <strong>3</strong> years as president, co-led the Science National Honor Society and served as treasurer of the National and Math honor societies. Logged about <strong>300</strong> hours of school service during senior year, including tutoring in biology, chemistry and geometry.</p>
   </div>
 </article>
 </section>
