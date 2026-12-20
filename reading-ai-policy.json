@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-20-google-safety-resignation",
+      "date": "2026-12-20",
+      "title": "Google engineer resigns publicly over AI safety concerns",
+      "summary": "The Associated Press reported December 19, 2026 that Neel Nanda, who said he led Google’s interpretability team, resigned and urged slower AI development and faster safety work. His warning is an expert assessment, not evidence that catastrophe will occur; the report describes concerns about interpretability and control rather than a new regulation or independently verified incident.",
+      "question": "What should institutions do when experienced safety researchers believe existing safeguards are inadequate, and what evidence should distinguish a warning from a demonstrated risk?",
+      "sources": [
+        {
+          "title": "Second Google engineer resigns publicly amid AI concerns",
+          "url": "https://apnews.com/article/fd1a6e106b8c44c65e6a79ed0a0fbab1"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-20-human-oversight",
       "date": "2026-12-20",
       "title": "Researchers struggle to track AI agents’ decisions",
