@@ -23,6 +23,12 @@
 .work-entry a:hover {text-decoration:underline; text-underline-offset:4px}
 .work-entry p + p {margin-top:.65rem}
 .work-entry strong {font-weight:700; color:#124a78}
+.work-entry .finding {
+  font-size:clamp(1.125rem,1.48vw,1.25rem); line-height:1.4;
+  letter-spacing:-.012em; color:var(--galactic); text-wrap:balance
+}
+.work-entry .finding strong {color:#09599c}
+.work-entry .finding + p {margin-top:.6rem; color:#385269}
 .work-entry .note {margin-top:.75rem; font-size:.91rem; color:#465e75}
 @media(max-width:740px) {
   .work-entry {grid-template-columns:1fr; gap:.95rem; padding:1.65rem 0}
@@ -42,8 +48,8 @@
     <a href="https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue10/IJHSR_2026_810_1.pdf" target="_blank" rel="noopener noreferrer">Read the paper <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Analyzed <strong>1,129</strong> lung tissue samples from The Cancer Genome Atlas in R and proposed a pathway linking circFNDC3B, miR-885-3p and MCM5 in non-small cell lung cancer. Analysis of <strong>22</strong> gene sets linked MCM5 to Ras signaling and insulin-like growth factor transport.</p>
-    <p>Higher MCM5 expression correlated with lower miR-885-3p expression (<i>r</i> = <strong>−0.281</strong>) and was associated with <strong>shorter overall survival</strong> (<i>p</i> = <strong>0.0018</strong>).</p>
+    <p class="finding">In non-small cell lung cancer, higher MCM5 expression was linked to <strong>shorter overall survival</strong> (<i>p</i> = <strong>0.0018</strong>).</p>
+    <p>Analyzed <strong>1,129</strong> TCGA lung samples and <strong>22</strong> gene sets in R. Found an inverse correlation between miR-885-3p and MCM5 (<i>r</i> = <strong>−0.281</strong>) and proposed a regulatory pathway linking both to circFNDC3B.</p>
     <p class="note">Long Island Science and Engineering Fair finalist.</p>
   </div>
 </article>
@@ -54,8 +60,8 @@
     <a href="cshl-project-board.pdf" target="_blank" rel="noopener noreferrer">View poster <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Developed and validated <strong>6</strong> <i>C. elegans</i> reporter strains. In one of these strains, captured the first live images of <i>let-7</i> transcription and measured the signal in <strong>114</strong> nuclei.</p>
-    <p><i>let-7</i> had a <strong>higher signal-to-noise ratio</strong> than <i>lin-4</i> (Cohen’s <i>d</i> = <strong>2.50</strong>). Balancing dMCP-GFP expression <strong>reduced background fluorescence</strong> and improved the signal-to-noise ratio (Cohen’s <i>d</i> = <strong>0.87</strong>).</p>
+    <p class="finding">Captured the <strong>first live images of <i>let-7</i> transcription</strong> in the study’s reporter strain.</p>
+    <p>Built <strong>6</strong> reporter strains and imaged <strong>114</strong> nuclei. Signal-to-noise was higher for <i>let-7</i> than for <i>lin-4</i> (Cohen’s <i>d</i> = <strong>2.50</strong>) and improved with balanced reporter expression (<i>d</i> = <strong>0.87</strong>).</p>
   </div>
 </article>
 <article class="work-entry">
@@ -65,9 +71,8 @@
     <a href="hofstra-project-board.pdf" target="_blank" rel="noopener noreferrer">View poster <span aria-hidden="true">↗</span></a>
   </div>
   <div>
-    <p>Led a student team comparing testosterone levels in common grackles and brown-headed cowbirds before and after <strong>15</strong> minutes of restraint. Helped measure testosterone by ELISA and analyzed differences by sex and species.</p>
-    <p>Grackles had <strong>higher baseline testosterone</strong> than cowbirds (<i>p</i> = <strong>0.0499</strong>).</p>
-    <p class="note">Grackle samples were too concentrated to measure the change after restraint reliably.</p>
+    <p class="finding">Common grackles had <strong>higher baseline testosterone</strong> than brown-headed cowbirds (<i>p</i> = <strong>0.0499</strong>).</p>
+    <p>Led a student team measuring testosterone before and after <strong>15</strong> minutes of restraint. Grackle samples were too concentrated to measure the change reliably.</p>
   </div>
 </article>
 </section>
