@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-20-human-oversight",
+      "date": "2026-12-20",
+      "title": "Researchers struggle to track AI agents’ decisions",
+      "summary": "OpenAI’s December 18, 2026 study found that researchers correctly identified their agents’ most important decisions on 51% of attempted multiple-choice questions, versus a 33% random baseline. The retrospective survey does not establish what researchers knew during the work, but shows why human approval alone is weak evidence of informed oversight.",
+      "question": "What should researchers demonstrate they understand before approving an AI-designed experiment?",
+      "sources": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-19-claude-conjectures",
       "date": "2026-12-19",
       "title": "Anthropic opens a catalog of Claude-generated biological conjectures",
