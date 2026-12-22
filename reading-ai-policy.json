@@ -2,6 +2,32 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-22-speed-limit-ai-self-improvement",
+      "date": "2026-12-22",
+      "title": "Read first: Anthropic pilots a speed limit on AI self-improvement",
+      "summary": "Anthropic — published December 21, 2026. Anthropic reports completing a voluntary 14-day waiting period that allowed safety work while restricting use of a new model for capabilities research. It estimates restricted work used 0.3% of the model’s compute, versus 12% for its predecessor, while acknowledging that permitted research outputs can still influence later training. This is a company-reported pilot, not an enacted requirement or proof that waiting periods reduce catastrophic risk. Why it matters: compliance percentages need careful interpretation when allowed work can indirectly accelerate the activity being restricted.",
+      "question": "What independent evidence would justify making waiting periods mandatory, and how should indirect contributions to future training be counted?",
+      "sources": [
+        {
+          "title": "Piloting a speed limit on AI self-improvement",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-22-claude-constitution",
+      "date": "2026-12-22",
+      "title": "Anthropic updates Claude’s constitution",
+      "summary": "Anthropic — published December 21, 2026. Anthropic published a revised document describing the behavior it aims to produce through training, including clearer treatment of collaboration among AI agents. The company says the revision largely refines existing principles and acknowledges that trained models will not always meet those standards. This is a company training framework, not legislation or a guarantee of compliance. Why it matters: written expectations for agent collaboration need corresponding tests of whether systems respect authority limits when another agent gives conflicting instructions.",
+      "question": "How can developers demonstrate that an agent respects its authority limits when another agent gives conflicting instructions?",
+      "sources": [
+        {
+          "title": "Updating Claude’s constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-21-healthcare-state-laws",
       "date": "2026-12-21",
       "title": "Healthcare AI rules approaching January deadlines",
