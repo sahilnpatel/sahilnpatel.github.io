@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-23-existing-law-memo",
+      "date": "2026-12-23",
+      "title": "White House emphasizes existing laws for AI harms",
+      "summary": "Reuters reported on December 22, 2026 that a White House task-force memo outlines existing legal protections against AI harms and asks agencies to consider updating rules or seeking additional authority. The memo describes the administration’s enforcement approach; it does not itself enact new AI legislation.",
+      "question": "Which AI risks can existing enforcement address, and which require preventive duties before deployment?",
+      "sources": [
+        {
+          "title": "White House AI task force says US already has laws to protect Americans",
+          "url": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-22-speed-limit-ai-self-improvement",
       "date": "2026-12-22",
       "title": "Read first: Anthropic pilots a speed limit on AI self-improvement",
