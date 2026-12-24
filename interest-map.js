@@ -3,35 +3,35 @@
     ai:{
       kicker:"AI & INTELLIGENT SYSTEMS",
       title:"Machines that can act in the world — Physical AI",
-      question:"I’m interested in lab robots that use sensor feedback to spot a failed step and decide when to stop or ask for help.",
+      question:"Lab robotics, sensor feedback, and self-driving labs that adapt experiments to new results.",
       label:"Robotics and autonomous labs →",
       href:"interests.html#robotics"
     },
     bio:{
       kicker:"COMPUTATIONAL BIOLOGY & MEDICINE",
       title:"Using computation to read biology — Biological AI",
-      question:"I’m interested in what gene expression and microscopy images can tell us about disease, and how well a model’s predictions hold up in new samples.",
+      question:"Gene expression, microscopy, and AI models that predict treatment response.",
       label:"My research →",
       href:"work.html#research-title"
     },
     policy:{
       kicker:"AI SAFETY & POLICY",
       title:"AI safety and public policy",
-      question:"A confident answer can change which experiment a scientist runs next. I’m interested in how to test for those errors and when to require human review.",
+      question:"Testing AI for scientific errors and setting standards for human review in healthcare.",
       label:"AI safety and policy readings →",
       href:"ai-policy.html"
     },
     philosophy:{
       kicker:"PHILOSOPHY & HUMAN PSYCHOLOGY",
       title:"Psychology and philosophy",
-      question:"I’m curious about why we trust certain people or tools, what changes our minds, and how groups make decisions when the evidence is incomplete.",
+      question:"Consciousness, trust in experts, and how groups make decisions with incomplete evidence.",
       label:"Browse the quotebook →",
       href:"quotes.html"
     },
     innovation:{
       kicker:"ENTREPRENEURSHIP & INNOVATION",
-      title:"Starting a scientific software company",
-      question:"I’d like to bring scientists and engineers together to build tools that researchers keep using. I’d start by watching where they lose time in the lab.",
+      title:"Scientific software startups",
+      question:"Designing research tools with scientists and testing them in the lab.",
       label:"Product design and teams →",
       href:"interests.html#startups"
     }
