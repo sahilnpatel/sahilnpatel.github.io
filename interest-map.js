@@ -30,7 +30,7 @@
     },
     innovation:{
       kicker:"ENTREPRENEURSHIP & INNOVATION",
-      title:"Scientific software startups",
+      title:"Entrepreneurship in scientific software",
       items:["Researcher interviews","Lab software prototypes","Product testing with scientists"],
       label:"Product design and teams →",
       href:"interests.html#startups"
