@@ -1,41 +1,44 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="Sahil Patel — research in biology, software projects, medical device consulting and community service."><title>Research & work — Sahil Patel</title><link rel="stylesheet" href="constellation.css?v=20261223-1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='10' y='48' font-size='48' fill='%230067c7' font-family='serif'%3Es%3C/text%3E%3C/svg%3E"><style data-page-style>
-.work-heading {margin:0; padding-bottom:clamp(2rem,4vw,3.25rem); border:0}
-.work-heading h1 {margin:0}
-.work-section {margin:0 0 clamp(2.25rem,5vw,4rem); color:var(--galactic)}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="Sahil Patel — research in biology, medical device consulting and community service."><title>Research & work — Sahil Patel</title><link rel="stylesheet" href="constellation.css?v=20261223-1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='10' y='48' font-size='48' fill='%230067c7' font-family='serif'%3Es%3C/text%3E%3C/svg%3E"><style data-page-style>
+.work-heading {margin:0; padding-block:clamp(2rem,5vw,4rem) clamp(2.25rem,4vw,3.5rem); border:0}
+.work-heading h1 {
+  margin:0; font:400 clamp(2rem,9vw,3.75rem)/1.08 var(--font-display);
+  letter-spacing:-.04em
+}
+.work-section {margin:0 0 var(--section-space); color:var(--galactic)}
 .work-section h2 {
-  margin:0; padding:1rem 0;
-  border-top:2px solid var(--galactic); border-bottom:1px solid var(--line);
-  font:600 1.125rem/1.3 var(--font-body); letter-spacing:-.02em
+  margin:0; padding-bottom:.8rem; border-bottom:1px solid #9bb6cc;
+  font:500 clamp(1.625rem,2.6vw,2.125rem)/1.2 var(--font-display);
+  letter-spacing:-.025em
 }
 .work-entry {
-  display:grid; grid-template-columns:minmax(0, 30%) minmax(0, 1fr);
-  gap:clamp(2rem,4vw,3.5rem); align-items:start; padding:clamp(1.65rem,3vw,2.25rem) 0
+  display:grid; grid-template-columns:minmax(0,31%) minmax(0,1fr);
+  gap:clamp(2rem,5vw,4rem); align-items:baseline;
+  padding-block:clamp(1.5rem,2.5vw,2rem);
+  font-family:var(--font-body)
 }
 .work-entry + .work-entry {border-top:1px solid var(--line)}
+.work-entry:last-child {padding-bottom:0}
 .work-entry h3 {
-  margin:0 0 .6rem; color:var(--galactic);
-  font:500 clamp(1.34rem,2vw,1.65rem)/1.2 var(--font-display);
-  letter-spacing:-.022em; text-wrap:balance
+  margin:0 0 .45rem; color:var(--galactic);
+  font:600 1.25rem/1.28 var(--font-body); letter-spacing:-.022em; text-wrap:balance
 }
-.work-entry p {margin:0; max-width:68ch; color:var(--ink); font:400 1.025rem/1.58 var(--font-body); text-wrap:pretty}
-.work-entry .credit {font-size:.875rem; line-height:1.55; color:var(--muted); text-wrap:pretty}
-.work-entry a {display:inline-block; margin-top:.7rem; color:#0965ad; font:500 .9rem/1.6 var(--font-body)}
+.work-entry p {
+  margin:0; max-width:69ch; color:#3d556d;
+  font:400 1rem/1.6 var(--font-body); text-wrap:pretty
+}
+.work-entry p + p {margin-top:.55rem}
+.work-entry .finding {font-size:1.0625rem; line-height:1.5; color:var(--ink); text-wrap:balance}
+.work-entry strong {font-weight:700; color:#154878}
+.work-entry .finding strong {color:#075aa3}
+.work-entry .credit, .work-entry .note, .work-entry a {font-size:.875rem; line-height:1.5; color:#4c647c}
+.work-entry a {display:inline-block; margin-top:.65rem; color:#0965ad; font-weight:500}
 .work-entry a:hover {text-decoration:underline; text-underline-offset:4px}
-.work-entry p + p {margin-top:.65rem}
-.work-entry strong {font-weight:700; color:#124a78}
-.work-entry .finding {
-  font-size:clamp(1.125rem,1.48vw,1.25rem); line-height:1.4;
-  letter-spacing:-.012em; color:var(--galactic); text-wrap:balance
-}
-.work-entry .finding strong {color:#09599c}
-.work-entry .finding + p {margin-top:.6rem; color:#385269}
-.work-entry .note {margin-top:.75rem; font-size:.91rem; color:#465e75}
-@media(max-width:740px) {
-  .work-entry {grid-template-columns:1fr; gap:.95rem; padding:1.65rem 0}
-  .work-entry h3 {margin-bottom:.4rem; font-size:1.45rem}
-  .work-entry p {font-size:1rem}
-  .work-entry a {margin-top:.45rem}
-  .work-heading h1 {font-size:clamp(2.1rem,9vw,3rem); letter-spacing:-.04em}
+.work-entry i {white-space:nowrap}
+@media (max-width:50rem) {
+  .work-entry {grid-template-columns:1fr; gap:.9rem}
+  .work-entry h3 {margin-bottom:.35rem}
+  .work-entry a {margin-top:.4rem}
+  .work-entry .finding {font-size:1rem}
 }
 </style></head><body><a class="skip" href="#main">Skip to content</a><header><a class="monogram" href="index.html" aria-label="Sahil Patel home">sp.</a><nav aria-label="Main navigation"><a href="index.html">home</a><a href="work.html" aria-current="page">research & work</a><a href="interests.html">interests</a><a href="hobbies.html">hobbies</a><a href="writing.html">writing</a></nav></header><main id="main">
 <div class="page-heading work-heading"><h1>Research &amp; work<span>.</span></h1></div>
@@ -77,7 +80,7 @@
 </article>
 </section>
 <section class="work-section" aria-labelledby="projects-title">
-<h2 id="projects-title">Software &amp; consulting</h2>
+<h2 id="projects-title">Consulting</h2>
 <article class="work-entry">
   <div>
     <h3>Ankle fusion devices</h3>
@@ -86,29 +89,6 @@
   <div>
     <p class="finding">Estimated the <strong>market size</strong> for Shotel Medical’s curved ankle fusion nail.</p>
     <p>Compared curved and straight nails and evaluated funding, reimbursement and distribution options.</p>
-  </div>
-</article>
-<article class="work-entry">
-  <div>
-    <h3>Ostinato</h3>
-    <p class="credit">Search and rescue robotics<br>Team project · 2026</p>
-    <a href="https://sahilnpatel.github.io/ostinato/live.html" target="_blank" rel="noopener noreferrer">Open camera demo <span aria-hidden="true">↗</span></a>
-  </div>
-  <div>
-    <p class="finding">Helped build a camera prototype that <strong>estimates breathing rate from chest motion</strong>.</p>
-    <p>Compared <strong>2</strong> camera positioning strategies across <strong>4</strong> simulated scenarios. When the signal is weak, the camera checks for a raised hand.</p>
-    <p class="note">Tested only on synthetic video. Accuracy in people remains unknown.</p>
-  </div>
-</article>
-<article class="work-entry">
-  <div>
-    <h3>Buzzle</h3>
-    <p class="credit">Assessment design · 2026</p>
-    <a href="https://buzzle-six.vercel.app/" target="_blank" rel="noopener noreferrer">Try Buzzle <span aria-hidden="true">↗</span></a>
-  </div>
-  <div>
-    <p class="finding">Designed <strong>3</strong> puzzles that track how players <strong>learn and apply new rules</strong>.</p>
-    <p>Players wire circuits, decode patterns and test a rule on a new map.</p>
   </div>
 </article>
 </section>
