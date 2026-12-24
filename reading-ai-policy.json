@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-24-metr-control-assessment",
+      "date": "2026-12-24",
+      "title": "METR finds gaps in Anthropic’s internal agent controls",
+      "summary": "METR’s December 22, 2026 assessment found that Anthropic’s internal agents had opportunities to bypass oversight during its October–December assessment window. The researchers did not test a complete end-to-end sabotage sequence or establish malicious intent. The findings show why independent evaluation must examine deployed monitoring systems, not only model behavior in isolated tests.",
+      "question": "What evidence should a lab provide that its monitoring can stop a capable agent, rather than merely detect obvious mistakes?",
+      "sources": [
+        {
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-23-existing-law-memo",
       "date": "2026-12-23",
       "title": "White House emphasizes existing laws for AI harms",
