@@ -11,6 +11,8 @@
   <style data-page-style>
     .constellation-map::before { background: #f7fbff; }
     .constellation-map .interest-field { inset: 0; width: 100%; height: 100%; border-radius: 0; z-index: 3; }
+    .curiosity-detail .interest-group { margin: 0; }
+    .curiosity-detail .interest-group li { margin: .35rem 0; }
   </style>
 </head>
 <body class="home-page">
@@ -70,7 +72,13 @@
         <div class="curiosity-detail" id="curiosity-detail" aria-live="polite">
           <p hidden id="curiosity-detail-kicker">AI &amp; INTELLIGENT SYSTEMS</p>
           <h3 id="curiosity-detail-title">Machines that can act in the world — Physical AI</h3>
-          <p id="curiosity-detail-question">Lab robotics, sensor feedback, and self-driving labs that adapt experiments to new results.</p>
+          <div class="interest-group">
+            <ul id="curiosity-detail-list">
+              <li>Self-driving labs</li>
+              <li>Sensor feedback and robot control</li>
+              <li>Error detection and recovery</li>
+            </ul>
+          </div>
           <a class="read-more" id="curiosity-detail-link" href="interests.html#robotics">Robotics and autonomous labs →</a>
         </div>
       </div>
@@ -101,7 +109,7 @@
   <dialog class="photo-dialog" aria-label="Photo viewer"><button class="photo-close" aria-label="Close photo">×</button><img class="full-photo" alt=""><p class="photo-caption"></p></dialog>
   <script src="app.js?v=20261223-1"></script>
   <script src="daily-reading.js?v=20261127-policy-only" defer></script>
-  <script src="interest-map.js?v=20261223-topics" defer></script>
+  <script src="interest-map.js?v=20261223-lists" defer></script>
   <script src="interest-field.js?v=20261129-star-trail" defer></script>
   <script src="genome-intro.js?v=20261123-mobile" defer></script>
 </body>
