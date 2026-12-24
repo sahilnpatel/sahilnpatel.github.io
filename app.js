@@ -21,38 +21,6 @@
     }
   };
 
-  const mountSoundtrack = () => {
-    if (document.getElementById('site-soundtrack')) return;
-    const dock = document.createElement('aside');
-    dock.id = 'site-soundtrack';
-    dock.className = 'site-soundtrack';
-    dock.setAttribute('aria-label', 'Site soundtrack');
-    dock.innerHTML = '<button class="soundtrack-toggle" type="button" aria-expanded="false" aria-controls="soundtrack-panel"><span class="soundtrack-star" aria-hidden="true">✦</span><span>soundtrack</span></button><section class="soundtrack-panel" id="soundtrack-panel" aria-label="Site soundtrack player" hidden><div class="soundtrack-heading"><div><p class="soundtrack-kicker">A LITTLE MUSIC FOR THE JOURNEY</p><p class="soundtrack-title">Les</p><p class="soundtrack-artist">Childish Gambino</p></div><button class="soundtrack-close" type="button" aria-label="Close soundtrack controls">×</button></div><div class="soundtrack-embed"></div><p class="soundtrack-caption">Press play to start. The player stays with you as you browse. · <a href="https://open.spotify.com/track/7ghKr0pCYyPPyp7t1FH8k4" target="_blank" rel="noopener noreferrer">Open in Spotify ↗</a></p></section>';
-    document.body.append(dock);
-    const toggle = dock.querySelector('.soundtrack-toggle');
-    const panel = dock.querySelector('.soundtrack-panel');
-    const close = dock.querySelector('.soundtrack-close');
-    let loaded = false;
-    const setOpen = open => {
-      panel.hidden = !open;
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Hide soundtrack controls' : 'Open soundtrack player');
-      if (open && !loaded) {
-        const frame = document.createElement('iframe');
-        frame.title = 'Spotify player for Les by Childish Gambino';
-        frame.src = 'https://open.spotify.com/embed/track/7ghKr0pCYyPPyp7t1FH8k4?utm_source=generator&theme=1';
-        frame.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture');
-        frame.setAttribute('loading', 'lazy');
-        frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-        frame.setAttribute('allowfullscreen', '');
-        dock.querySelector('.soundtrack-embed').append(frame);
-        loaded = true;
-      }
-    };
-    toggle.addEventListener('click', () => setOpen(panel.hidden));
-    close.addEventListener('click', () => setOpen(false));
-  };
-
   const pagePaths = new Set(['/', '/index.html', '/work.html', '/interests.html', '/hobbies.html', '/writing.html', '/ai-policy.html', '/quotes.html']);
   let navigationId = 0;
   const showPage = async (address, addHistory) => {
@@ -137,5 +105,4 @@
   window.addEventListener('popstate', () => showPage(location.href, false));
 
   initPageFeatures();
-  mountSoundtrack();
 })();
