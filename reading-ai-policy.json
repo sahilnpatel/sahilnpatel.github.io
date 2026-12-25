@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-25-altman-capability-limits",
+      "date": "2026-12-25",
+      "title": "Altman proposes federal limits on AI capabilities",
+      "summary": "BetaNews reported on December 24, 2026 that Sam Altman proposed a federal regulator empowered to set capability limits for advanced AI and require safety evidence before developers cross them. His proposal also calls for independent inspections and eventual limits tied to human abilities, but leaves the measurement method unspecified. These are proposed powers, not enacted rules.",
+      "question": "Who should decide which AI capabilities require a development pause, and what evidence should justify restarting?",
+      "sources": [
+        {
+          "title": "Altman calls for federal AI regulator that could cap model intelligence",
+          "url": "https://betanews.com/article/altman-federal-ai-agency-capability-limits/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-24-metr-control-assessment",
       "date": "2026-12-24",
       "title": "METR finds gaps in Anthropic’s internal agent controls",
