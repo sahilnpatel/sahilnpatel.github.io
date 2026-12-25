@@ -4,13 +4,30 @@
     if (photoDialog && !photoDialog.dataset.bound) {
       photoDialog.dataset.bound = 'true';
       const full = photoDialog.querySelector('.full-photo');
-      document.querySelectorAll('.photo-open').forEach(link => link.addEventListener('click', event => {
-        event.preventDefault();
+      const photos = Array.from(document.querySelectorAll('.photo-open'));
+      let ordered = photos;
+      let active = 0;
+      function selectPhoto(index) {
+        active = (index + ordered.length) % ordered.length;
+        const link = ordered[active];
         full.src = link.href;
         full.alt = link.querySelector('img').alt;
         photoDialog.querySelector('.photo-caption').textContent = link.dataset.caption;
+      }
+      photos.forEach(link => link.addEventListener('click', event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        // The wide landscape photo moves above the pair of portraits on phones.
+        ordered = photos.slice().sort((a, b) => a.offsetTop - b.offsetTop || a.offsetLeft - b.offsetLeft);
+        selectPhoto(ordered.indexOf(link));
         photoDialog.showModal();
       }));
+      photoDialog.querySelector('.photo-prev').addEventListener('click', () => selectPhoto(active - 1));
+      photoDialog.querySelector('.photo-next').addEventListener('click', () => selectPhoto(active + 1));
+      photoDialog.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') selectPhoto(active - 1);
+        if (event.key === 'ArrowRight') selectPhoto(active + 1);
+      });
       photoDialog.querySelector('.photo-close').addEventListener('click', () => photoDialog.close());
       photoDialog.addEventListener('click', event => {
         if (event.target === photoDialog) {
@@ -70,7 +87,7 @@
       else window.scrollTo(0, 0);
       initPageFeatures();
 
-      const pageScripts = ['daily-reading.js', 'interest-map.js', 'interest-field.js', 'quotes.js', 'genome-intro.js'];
+      const pageScripts = ['daily-reading.js', 'interest-field.js', 'quotes.js', 'genome-intro.js'];
       document.querySelectorAll('script[src]').forEach(script => {
         try {
           const pathname = new URL(script.src).pathname;

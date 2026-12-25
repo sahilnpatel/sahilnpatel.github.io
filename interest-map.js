@@ -36,15 +36,18 @@
       href:"interests.html#startups"
     }
   };
-  const mapEl=document.querySelector(".constellation-map");
-  const buttons=mapEl&&mapEl.querySelectorAll("[data-interest]");
-  const kicker=document.getElementById("curiosity-detail-kicker");
-  const title=document.getElementById("curiosity-detail-title");
-  const list=document.getElementById("curiosity-detail-list");
-  const link=document.getElementById("curiosity-detail-link");
-  const detail=document.getElementById("curiosity-detail");
-  if(!mapEl||!buttons.length||!kicker||!title||!list||!link)return;
-  function select(button){
+  // Listen once so topics are ready on arrival from any other page.
+  document.addEventListener("click", event => {
+    const button=event.target.closest(".constellation-node[data-interest]");
+    if (!button) return;
+    const mapEl=button.closest(".constellation-map");
+    const buttons=mapEl&&mapEl.querySelectorAll("[data-interest]");
+    const kicker=document.getElementById("curiosity-detail-kicker");
+    const title=document.getElementById("curiosity-detail-title");
+    const list=document.getElementById("curiosity-detail-list");
+    const link=document.getElementById("curiosity-detail-link");
+    const detail=document.getElementById("curiosity-detail");
+    if(!mapEl||!buttons.length||!kicker||!title||!list||!link)return;
     const entry=entries[button.dataset.interest];
     if(!entry)return;
     buttons.forEach(item=>item.setAttribute("aria-pressed",String(item===button)));
@@ -61,7 +64,5 @@
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && typeof detail.animate === "function") {
       detail.animate([{opacity:.62,transform:"translateY(5px)"},{opacity:1,transform:"translateY(0)"}],{duration:180,easing:"ease-out"});
     }
-  }
-
-  buttons.forEach(button=>button.addEventListener("click",()=>select(button)));
+  });
 })();

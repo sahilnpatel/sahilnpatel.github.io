@@ -127,11 +127,14 @@
     function frame(now) {
       start ??= now;
       const t = now - start;
-      if (t >= end || motion.matches || !title.isConnected || canvas !== activeCanvas || title.getBoundingClientRect().bottom <= 0 ||
-          innerWidth !== width || Math.abs(title.getBoundingClientRect().width - bounds.width) > 1) {
+      const current = title.getBoundingClientRect();
+      if (t >= end || motion.matches || !title.isConnected || canvas !== activeCanvas || current.bottom <= 0 ||
+          innerWidth !== width || Math.abs(current.width - bounds.width) > 1) {
         finish();
         return;
       }
+      // Keep the letters aligned with the name if the reader scrolls during the intro.
+      canvas.style.transform = 'translateY(' + (current.top - bounds.top) + 'px)';
       ctx.clearRect(0, 0, width, height);
       const halo = clamp(t / 170) * (1 - smooth(clamp((t - 650) / 760)));
       if (halo > 0) {

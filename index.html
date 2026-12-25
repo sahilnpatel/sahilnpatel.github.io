@@ -6,68 +6,64 @@
   <meta name="theme-color" content="#fbfdff">
   <meta name="description" content="Sahil Patel — Autonomous scientific discovery, AI evaluation, scientific software, biology, and robotics.">
   <title>Sahil Patel</title>
-  <link rel="stylesheet" href="constellation.css?v=20261223-type2">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='10' y='48' font-size='48' fill='%230067c7' font-family='serif'%3Es%3C/text%3E%3C/svg%3E">
-  <style data-page-style>
-    .constellation-map::before { background: #f7fbff; }
-    .constellation-map .interest-field { inset: 0; width: 100%; height: 100%; border-radius: 0; z-index: 3; }
-    .curiosity-detail .interest-group { margin: 0; }
-    .curiosity-detail .interest-group li { margin: .35rem 0; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;display=swap">
+  <link rel="stylesheet" href="constellation.css?v=20261225-edition">
+  <script src="interest-map.js?v=20261225-topics" defer></script>
 </head>
 <body class="home-page">
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <a class="monogram" href="index.html" aria-label="Sahil Patel home">sp.</a>
     <nav aria-label="Main navigation">
-      <a href="index.html" aria-current="page">home</a>
-      <a href="work.html">research &amp; work</a>
-      <a href="interests.html">interests</a>
-      <a href="hobbies.html">hobbies</a>
-      <a href="writing.html">writing</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="work.html">Research &amp; work</a>
+      <a href="interests.html">Interests</a>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="writing.html">Writing</a>
     </nav>
   </header>
   <main id="main">
-    <section id="intro" class="home-intro" aria-labelledby="name">
-      <p class="location">From Long Island. Currently in Atlanta.</p>
-      <div class="name-row"><h1 id="name"><span class="name-title">Sahil Patel<span>.</span></span></h1></div>
-      <p class="subtitle">Computer Engineering at Georgia Tech · Stamps President’s Scholar</p>
-      <div class="intro-bio">
-        <img class="intro-portrait" src="sahil-portrait.webp" alt="Sahil Patel leaning against a white column" width="600" height="750">
-        <div class="intro-bio-copy">
-          <p>I’m interested in autonomous scientific discovery, especially AI evaluation, scientific software, and lab robotics.</p>
-          <p>My research spans transcriptional dynamics in vivo at the <a href="https://hammelllab.cshl.edu/" target="_blank" rel="noopener noreferrer">Hammell Lab</a>, endocrinology at the <a href="https://kathleenslynch.wixsite.com/lynchlab" target="_blank" rel="noopener noreferrer">Lynch Lab</a>, and a bioinformatics study of a candidate RNA pathway in non-small cell lung cancer published in <a href="https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue10/IJHSR_2026_810_1.pdf" target="_blank" rel="noopener noreferrer">IJHSR</a>.</p>
-          <p>I’m an Eagle Scout and founded <a href="https://www.listentolead.org/" target="_blank" rel="noopener noreferrer">Listen to Lead</a>, a youth service nonprofit.</p>
-          <div class="links" aria-label="Contact and profiles">
-            <a href="mailto:sahilpatel@gatech.edu">Email</a>
-            <a href="https://www.linkedin.com/in/sahilpatel880/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://github.com/sahilnpatel" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </div>
-        </div>
+<section id="intro" class="home-intro" aria-labelledby="name">
+      <h1 id="name"><span class="name-title">Sahil Patel<span>.</span></span></h1>
+      <img class="intro-portrait" src="sahil-portrait.webp" alt="Sahil Patel" width="600" height="750" fetchpriority="high">
+      <p class="subtitle">Computer Engineering at Georgia&nbsp;Tech <span aria-hidden="true">·</span> Stamps President’s Scholar</p>
+      <p class="location"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M19 10c0 5.5-7 11.5-7 11.5s-7-6-7-11.5a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>From Long Island. Currently&nbsp;in&nbsp;Atlanta.</span></p>
+      <div class="intro-bio-copy">
+        <p>I’m interested in autonomous scientific discovery, especially <a href="interests.html#evaluation">AI evaluation</a>, <a href="interests.html#software">scientific software</a>, and <a href="interests.html#robotics">lab robotics</a>.</p>
+        <p>I studied transcriptional dynamics in vivo at the <a href="https://hammelllab.cshl.edu/" target="_blank" rel="noopener noreferrer">Hammell Lab</a>, researched endocrinology at the <a href="https://kathleenslynch.wixsite.com/lynchlab" target="_blank" rel="noopener noreferrer">Lynch Lab</a>, and published an <a href="https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue10/IJHSR_2026_810_1.pdf" target="_blank" rel="noopener noreferrer">IJHSR</a> paper on a candidate RNA pathway in non-small cell lung cancer.</p>
+        <p>I’m an Eagle Scout and founded <a href="https://www.listentolead.org/" target="_blank" rel="noopener noreferrer">Listen to Lead</a>, a youth service nonprofit.</p>
+      </div>
+      <div class="links" aria-label="Contact and profiles">
+        <a href="mailto:sahilpatel@gatech.edu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://www.linkedin.com/in/sahilpatel880/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="3"/><circle cx="7.6" cy="8" r="1.2" fill="currentColor" stroke="none"/><path d="M7.6 11v6m4-6v6m0-3a2.8 2.8 0 0 1 5.6 0v3" stroke-width="2"/></svg>LinkedIn</a>
+        <a href="https://github.com/sahilnpatel" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M9 21.6v-3.1c0-1 .3-1.7.8-2.1-3.2-.3-6-1.5-6-6a4.8 4.8 0 0 1 1.4-3.5 5 5 0 0 1 .2-4.1s1.4-.3 4.2 1.4a12 12 0 0 1 5.2 0c2.8-1.7 4.2-1.4 4.2-1.4a5.2 5.2 0 0 1 .2 4.1 4.8 4.8 0 0 1 1.4 3.5c0 4.5-2.8 5.7-6 6 .5.4.9 1.2.9 2.3v3M9 19c-4 1.3-4.5-2.7-6.5-2.7"/></svg>GitHub</a>
       </div>
     </section>
 
     <section id="interests" class="home-interests" aria-labelledby="curiosity-heading">
       <div class="curiosity-heading">
-        <div>
-          <h2 id="curiosity-heading">What I’m into</h2>
-        </div>
-        <a class="read-more interest-cta" href="interests.html">Explore all interests →</a>
+        <h2 id="curiosity-heading">What I’m into</h2>
+        <a class="read-more interest-cta" href="interests.html">All interests →</a>
       </div>
       <div class="constellation-interface">
         <div class="constellation-map" data-active="ai" role="group" aria-label="Select an interest">
           <canvas class="interest-field" id="interest-field" aria-hidden="true"></canvas>
-          <svg class="constellation-lines" viewBox="0 0 320 280" aria-hidden="true">
-            <path d="M160 140 160 51M160 140 211 99M160 140 211 201M160 140 109 201M160 140 109 99"/>
-            <circle cx="160" cy="140" r="3"/>
-            
+          <svg class="constellation-lines" viewBox="0 0 500 270" preserveAspectRatio="none" aria-hidden="true">
+            <g fill="#4284c9"><circle cx="475.4" cy="229.4" r="0.9" opacity="0.38"/><circle cx="8.3" cy="39.9" r="0.75" opacity="0.61"/><circle cx="56.4" cy="45.4" r="0.75" opacity="0.49"/><circle cx="166.6" cy="171.9" r="0.9" opacity="0.46"/><circle cx="196.7" cy="89.9" r="0.9" opacity="0.48"/><circle cx="205.7" cy="126.5" r="0.9" opacity="0.32"/><circle cx="490.9" cy="58.9" r="0.75" opacity="0.22"/><circle cx="273.3" cy="168.7" r="0.9" opacity="0.65"/><circle cx="24.5" cy="104.2" r="0.9" opacity="0.41"/><circle cx="35.5" cy="26.3" r="0.9" opacity="0.57"/><circle cx="124.4" cy="26.4" r="1.65" opacity="0.48"/><circle cx="273.2" cy="143.8" r="1.65" opacity="0.34"/><circle cx="425.5" cy="234.1" r="1.65" opacity="0.43"/><circle cx="260.9" cy="194.3" r="0.75" opacity="0.31"/><circle cx="16.2" cy="206.0" r="1.65" opacity="0.26"/><circle cx="99.4" cy="70.0" r="0.75" opacity="0.57"/><circle cx="305.0" cy="85.9" r="0.9" opacity="0.49"/><circle cx="418.5" cy="11.0" r="0.9" opacity="0.65"/><circle cx="196.0" cy="145.5" r="0.9" opacity="0.24"/><circle cx="108.4" cy="66.6" r="0.9" opacity="0.47"/><circle cx="311.5" cy="106.1" r="0.9" opacity="0.43"/><circle cx="352.5" cy="10.1" r="1.3" opacity="0.45"/><circle cx="198.7" cy="147.6" r="0.75" opacity="0.42"/><circle cx="191.4" cy="204.5" r="1.65" opacity="0.32"/><circle cx="445.3" cy="41.9" r="1.3" opacity="0.22"/><circle cx="485.7" cy="52.6" r="1.3" opacity="0.39"/><circle cx="19.4" cy="96.6" r="1.65" opacity="0.22"/><circle cx="92.2" cy="50.5" r="0.75" opacity="0.34"/><circle cx="10.9" cy="119.3" r="0.75" opacity="0.31"/><circle cx="236.2" cy="231.4" r="0.9" opacity="0.48"/><circle cx="112.9" cy="60.9" r="0.9" opacity="0.59"/><circle cx="277.1" cy="238.0" r="0.9" opacity="0.20"/><circle cx="350.2" cy="259.2" r="0.75" opacity="0.27"/><circle cx="125.0" cy="173.0" r="0.9" opacity="0.43"/><circle cx="485.7" cy="37.9" r="1.3" opacity="0.62"/><circle cx="235.4" cy="118.9" r="1.3" opacity="0.41"/><circle cx="137.3" cy="174.6" r="0.75" opacity="0.38"/><circle cx="334.1" cy="135.7" r="0.9" opacity="0.38"/><circle cx="472.6" cy="223.4" r="0.9" opacity="0.48"/><circle cx="139.7" cy="38.0" r="0.75" opacity="0.32"/><circle cx="248.6" cy="242.8" r="1.3" opacity="0.51"/><circle cx="298.3" cy="156.9" r="0.9" opacity="0.35"/><circle cx="286.0" cy="231.0" r="1.3" opacity="0.36"/><circle cx="7.8" cy="201.5" r="1.65" opacity="0.30"/><circle cx="467.2" cy="166.4" r="0.75" opacity="0.29"/><circle cx="470.6" cy="38.9" r="0.9" opacity="0.47"/><circle cx="111.0" cy="256.0" r="1.65" opacity="0.46"/><circle cx="274.8" cy="192.4" r="0.9" opacity="0.56"/><circle cx="342.6" cy="38.2" r="0.9" opacity="0.25"/><circle cx="477.9" cy="157.2" r="0.9" opacity="0.42"/><circle cx="448.1" cy="54.6" r="1.65" opacity="0.45"/><circle cx="342.1" cy="18.6" r="1.65" opacity="0.30"/><circle cx="254.7" cy="243.4" r="0.9" opacity="0.59"/><circle cx="174.7" cy="44.8" r="0.75" opacity="0.46"/><circle cx="420.9" cy="67.9" r="0.9" opacity="0.39"/></g>
+            <g fill="none" stroke="#91b8df" stroke-width="1.1">
+              <polygon points="255,45.9 420,105.3 370,197.1 120,218.7 95,129.6"/>
+              <path d="M95 129.6 246 136 370 197.1 M255 45.9 246 136 120 218.7" stroke-dasharray="3 5"/>
+            </g>
+            <circle cx="246" cy="136" r="3" fill="#6b9dd1"/>
           </svg>
-          <div class="constellation-core" aria-hidden="true"><span class="core-mark">sp</span></div>
-          <button class="constellation-node node-ai" type="button" data-interest="ai" aria-pressed="true" aria-controls="curiosity-detail"><span>Physical AI</span></button>
-          <button class="constellation-node node-bio" type="button" data-interest="bio" aria-pressed="false" aria-controls="curiosity-detail"><span>Biological AI</span></button>
-          <button class="constellation-node node-policy" type="button" data-interest="policy" aria-pressed="false" aria-controls="curiosity-detail"><span>AI &amp; policy</span></button>
-          <button class="constellation-node node-philosophy" type="button" data-interest="philosophy" aria-pressed="false" aria-controls="curiosity-detail"><span>People &amp; ideas</span></button>
-          <button class="constellation-node node-innovation" type="button" data-interest="innovation" aria-pressed="false" aria-controls="curiosity-detail"><span>Entrepreneurship</span></button>
+          <button class="constellation-node node-ai" type="button" data-interest="ai" style="--x:51%;--y:17%" aria-pressed="true" aria-controls="curiosity-detail"><span>Physical AI</span></button>
+          <button class="constellation-node node-bio" type="button" data-interest="bio" style="--x:84%;--y:39%" aria-pressed="false" aria-controls="curiosity-detail"><span>Biological AI</span></button>
+          <button class="constellation-node node-policy" type="button" data-interest="policy" style="--x:74%;--y:73%" aria-pressed="false" aria-controls="curiosity-detail"><span>AI &amp; policy</span></button>
+          <button class="constellation-node node-philosophy" type="button" data-interest="philosophy" style="--x:24%;--y:81%" aria-pressed="false" aria-controls="curiosity-detail"><span>People &amp; ideas</span></button>
+          <button class="constellation-node node-innovation" type="button" data-interest="innovation" style="--x:19%;--y:48%" aria-pressed="false" aria-controls="curiosity-detail"><span>Entrepreneurship</span></button>
         </div>
         <div class="curiosity-detail" id="curiosity-detail" aria-live="polite">
           <p hidden id="curiosity-detail-kicker">AI &amp; INTELLIGENT SYSTEMS</p>
@@ -82,15 +78,14 @@
           <a class="read-more" id="curiosity-detail-link" href="interests.html#robotics">Robotics and autonomous labs →</a>
         </div>
       </div>
-      <p class="curiosity-now"><strong>Currently exploring:</strong> <a href="interests.html#evaluation">AI evaluation</a> · <a href="interests.html#software">Scientific data tools</a> · <a href="interests.html#robotics">Self-driving labs</a></p>
     </section>
 
     <section id="photos" class="photo-strip" aria-label="A few moments">
-      <div class="photo-heading"><span>A few moments</span><span class="photo-note">Click a photo to enlarge</span></div>
+      <div class="photo-heading"><h2>In photos</h2></div>
       <div class="personal-photos">
-        <figure class="photo-card research"><a class="photo-open" href="research.jpg" data-caption="Presenting my research" aria-label="View photo: Presenting my research"><img src="research.jpg" alt="Sahil beside his microRNA research poster" width="1200" height="1600" loading="lazy"></a><figcaption>Presenting my research</figcaption></figure>
-        <figure class="photo-card mountains"><a class="photo-open" href="mountains.jpg" data-caption="A day outside" aria-label="View photo: A day outside"><img src="mountains.jpg" alt="Sahil standing on a rocky mountain summit" width="1800" height="1200" loading="lazy"></a><figcaption>A day outside</figcaption></figure>
-        <figure class="photo-card georgia-tech"><a class="photo-open" href="georgia-tech.jpg" data-caption="Georgia Tech" aria-label="View photo: Georgia Tech"><img src="georgia-tech.jpg" alt="Sahil with Buzz in front of Tech Tower" width="1200" height="1600" loading="lazy"></a><figcaption>Georgia Tech</figcaption></figure>
+        <figure class="photo-card research"><a class="photo-open" href="research.jpg" data-caption="MicroRNA research" aria-label="View photo: MicroRNA research"><img src="research.jpg" alt="Sahil beside his microRNA research poster" width="1200" height="1600" loading="lazy"></a><figcaption>MicroRNA research</figcaption></figure>
+        <figure class="photo-card mountains"><a class="photo-open" href="mountains.jpg" data-caption="At the summit" aria-label="View photo: At the summit"><img src="mountains.jpg" alt="Sahil standing on a rocky mountain summit" width="1800" height="1200" loading="lazy"></a><figcaption>At the summit</figcaption></figure>
+        <figure class="photo-card georgia-tech"><a class="photo-open" href="georgia-tech.jpg" data-caption="With Buzz at Tech" aria-label="View photo: With Buzz at Tech"><img src="georgia-tech.jpg" alt="Sahil with Buzz in front of Tech Tower" width="1200" height="1600" loading="lazy"></a><figcaption>With Buzz at Tech</figcaption></figure>
       </div>
     </section>
 
@@ -103,14 +98,17 @@
     </section>
   </main>
   <footer>
-    <span>Long Island → Atlanta</span>
-    <span><a href="mailto:sahilpatel@gatech.edu">Email</a> · <a href="https://www.linkedin.com/in/sahilpatel880/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/sahilnpatel" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+    <a href="index.html" class="footer-name">Sahil Patel</a>
+    <div class="footer-links"><a href="mailto:sahilpatel@gatech.edu">Email</a> <a href="https://www.linkedin.com/in/sahilpatel880/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://github.com/sahilnpatel" target="_blank" rel="noopener noreferrer">GitHub</a></div>
   </footer>
-  <dialog class="photo-dialog" aria-label="Photo viewer"><button class="photo-close" aria-label="Close photo">×</button><img class="full-photo" alt=""><p class="photo-caption"></p></dialog>
-  <script src="app.js?v=20261223-1"></script>
-  <script src="daily-reading.js?v=20261127-policy-only" defer></script>
-  <script src="interest-map.js?v=20261223-entrepreneurship" defer></script>
+  <dialog class="photo-dialog" aria-label="Photo viewer"><button class="photo-close" aria-label="Close photo">×</button><img class="full-photo" alt=""><div class="gallery-controls">
+      <button class="photo-prev" aria-label="Previous photo">←</button>
+      <p class="photo-caption" aria-live="polite"></p>
+      <button class="photo-next" aria-label="Next photo">→</button>
+    </div></dialog>
+  <script src="app.js?v=20261225-nav"></script>
+  <script src="daily-reading.js?v=20261225-archive" defer></script>
   <script src="interest-field.js?v=20261129-star-trail" defer></script>
-  <script src="genome-intro.js?v=20261123-mobile" defer></script>
+  <script src="genome-intro.js?v=20261225-scroll" defer></script>
 </body>
 </html>
