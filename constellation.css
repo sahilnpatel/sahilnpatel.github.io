@@ -96,8 +96,13 @@ footer { border-top:1px solid var(--line); padding:1.1rem 0 1.8rem; color:var(--
 /* Interest map */
 .home-page main > section + section { border-top:1px solid var(--line); padding-top:clamp(1.6rem,3vw,2.2rem) }
 .constellation-interface { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:7%; align-items:center; margin-block:1.35rem 2.2rem }
-.constellation-map { position:relative; width:100%; min-width:0; height:clamp(245px,25vw,280px); isolation:isolate }
-.interest-field,.constellation-lines { position:absolute; inset:0; width:100%; height:100%; pointer-events:none }
+.interest-sky { min-width:0 }
+.constellation-map { position:relative; padding-block:3.55rem 3.75rem; isolation:isolate }
+.sky-plot { position:relative; aspect-ratio:500/140; container-type:inline-size }
+.interest-field,.constellation-lines,.sky-dust { position:absolute; inset:0; width:100%; height:100%; pointer-events:none }
+.interest-sky figcaption { margin-top:.45rem; color:var(--quiet); font-size:.8125rem; line-height:1.45; text-align:center; text-wrap:balance }
+.interest-sky figcaption em { font:500 italic 1rem/1.35 var(--display); color:var(--navy) }
+.interest-sky figcaption span { color:#5386b6; margin-inline:.22rem }
 .interest-field { z-index:2 }
 .constellation-node {
   position:absolute; left:var(--x); top:var(--y); transform:translate(-50%,-50%);
@@ -112,10 +117,18 @@ footer { border-top:1px solid var(--line); padding:1.1rem 0 1.8rem; color:var(--
 }
 .constellation-node::after { width:1.65rem; height:1.65rem; border:1px solid transparent; border-radius:50% }
 .constellation-node span {
-  position:absolute; top:calc(50% + 13px); padding:.12rem .3rem; border-radius:3px;
-  background:var(--paper); text-underline-offset:.22em
+  position:absolute; top:calc(50% + 14px); padding:.14rem .17rem; border-radius:3px;
+  background:var(--paper); text-underline-offset:.22em; width:max-content
 }
-.node-ai span,.node-bio span,.node-innovation span { top:auto; bottom:calc(50% + 13px) }
+.node-ai span,.node-bio span,.node-innovation span { top:auto; bottom:calc(50% + 14px) }
+.node-innovation span { transform:translateX(max(0px,50% - 11cqw)) }
+.node-bio span { transform:translateX(min(0px,11cqw - 50%)) }
+.constellation-node small {
+  position:absolute; left:50%; transform:translateX(-50%); top:100%; opacity:0;
+  color:var(--quiet); font:500 italic .85rem/1.2 var(--display); transition:opacity .16s;
+}
+.node-ai small,.node-bio small,.node-innovation small { top:auto; bottom:100% }
+.constellation-node:is([aria-pressed=true],:hover,:focus-visible) small { opacity:1 }
 .constellation-node[aria-pressed=true],.constellation-node:hover { color:var(--blue) }
 .constellation-node[aria-pressed=true] span { font-weight:600 }
 .constellation-node:hover span,.constellation-node:focus-visible span { text-decoration:underline }
@@ -255,8 +268,8 @@ body:has(.photo-dialog[open]) { overflow:hidden }
 }
 @media (max-width:45rem) {
   :root { --gutter:clamp(1.1rem,5.3vw,2rem) }
-  .constellation-interface { grid-template-columns:minmax(0,1fr); gap:1.25rem; margin-top:1.55rem }
-  .constellation-map { width:min(100%,28rem); margin-inline:auto; height:clamp(228px,60vw,260px) }
+  .constellation-interface { grid-template-columns:minmax(0,1fr); gap:1.65rem; margin-top:1.1rem }
+  .interest-sky { width:min(100%,28rem); margin-inline:auto }
   .curiosity-detail { padding:0; border:0; min-height:12rem }
   .curiosity-detail h3 { max-width:none; text-wrap:pretty }
   .interest-index,.reading-grid { grid-template-columns:1fr; gap:1.8rem }
@@ -290,7 +303,9 @@ body:has(.photo-dialog[open]) { overflow:hidden }
   .links { gap:1.25rem }
   .links a,.read-more { font-size:.85rem }
   .curiosity-heading,.photo-heading,.reading-heading-row { gap:.65rem }
-  .node-innovation span { transform:translateX(.18rem) }
+  .interest-sky figcaption { font-size:.76rem }
+  .interest-sky figcaption em { font-size:.94rem }
+  .interest-sky figcaption span { margin-inline:.08rem }
   .constellation-node { font-size:.8rem }
   .pastime-text { display:block }
   .pastimes .pastime-text .interest-group + .interest-group { border-top:1px solid var(--line); padding-top:1.3rem; margin-top:1.3rem }
@@ -309,6 +324,8 @@ body:has(.photo-dialog[open]) { overflow:hidden }
   .jump { font-size:.76rem; gap:.65rem }
   .archive-controls { gap:.4rem }
   .constellation-node { font-size:.77rem }
+  .interest-sky figcaption em { display:block }
+  .interest-sky figcaption span { display:none }
   footer,.footer-links { gap:.75rem }
 }
 @media (prefers-reduced-motion:no-preference) {

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;display=swap">
-  <link rel="stylesheet" href="constellation.css?v=20261225-edition">
+  <link rel="stylesheet" href="constellation.css?v=20261225-cassiopeia">
   <script src="interest-map.js?v=20261225-topics" defer></script>
 </head>
 <body class="home-page">
@@ -49,22 +49,46 @@
         <a class="read-more interest-cta" href="interests.html">All interests →</a>
       </div>
       <div class="constellation-interface">
-        <div class="constellation-map" data-active="ai" role="group" aria-label="Select an interest">
-          <canvas class="interest-field" id="interest-field" aria-hidden="true"></canvas>
-          <svg class="constellation-lines" viewBox="0 0 500 270" preserveAspectRatio="none" aria-hidden="true">
-            <g fill="#4284c9"><circle cx="475.4" cy="229.4" r="0.9" opacity="0.38"/><circle cx="8.3" cy="39.9" r="0.75" opacity="0.61"/><circle cx="56.4" cy="45.4" r="0.75" opacity="0.49"/><circle cx="166.6" cy="171.9" r="0.9" opacity="0.46"/><circle cx="196.7" cy="89.9" r="0.9" opacity="0.48"/><circle cx="205.7" cy="126.5" r="0.9" opacity="0.32"/><circle cx="490.9" cy="58.9" r="0.75" opacity="0.22"/><circle cx="273.3" cy="168.7" r="0.9" opacity="0.65"/><circle cx="24.5" cy="104.2" r="0.9" opacity="0.41"/><circle cx="35.5" cy="26.3" r="0.9" opacity="0.57"/><circle cx="124.4" cy="26.4" r="1.65" opacity="0.48"/><circle cx="273.2" cy="143.8" r="1.65" opacity="0.34"/><circle cx="425.5" cy="234.1" r="1.65" opacity="0.43"/><circle cx="260.9" cy="194.3" r="0.75" opacity="0.31"/><circle cx="16.2" cy="206.0" r="1.65" opacity="0.26"/><circle cx="99.4" cy="70.0" r="0.75" opacity="0.57"/><circle cx="305.0" cy="85.9" r="0.9" opacity="0.49"/><circle cx="418.5" cy="11.0" r="0.9" opacity="0.65"/><circle cx="196.0" cy="145.5" r="0.9" opacity="0.24"/><circle cx="108.4" cy="66.6" r="0.9" opacity="0.47"/><circle cx="311.5" cy="106.1" r="0.9" opacity="0.43"/><circle cx="352.5" cy="10.1" r="1.3" opacity="0.45"/><circle cx="198.7" cy="147.6" r="0.75" opacity="0.42"/><circle cx="191.4" cy="204.5" r="1.65" opacity="0.32"/><circle cx="445.3" cy="41.9" r="1.3" opacity="0.22"/><circle cx="485.7" cy="52.6" r="1.3" opacity="0.39"/><circle cx="19.4" cy="96.6" r="1.65" opacity="0.22"/><circle cx="92.2" cy="50.5" r="0.75" opacity="0.34"/><circle cx="10.9" cy="119.3" r="0.75" opacity="0.31"/><circle cx="236.2" cy="231.4" r="0.9" opacity="0.48"/><circle cx="112.9" cy="60.9" r="0.9" opacity="0.59"/><circle cx="277.1" cy="238.0" r="0.9" opacity="0.20"/><circle cx="350.2" cy="259.2" r="0.75" opacity="0.27"/><circle cx="125.0" cy="173.0" r="0.9" opacity="0.43"/><circle cx="485.7" cy="37.9" r="1.3" opacity="0.62"/><circle cx="235.4" cy="118.9" r="1.3" opacity="0.41"/><circle cx="137.3" cy="174.6" r="0.75" opacity="0.38"/><circle cx="334.1" cy="135.7" r="0.9" opacity="0.38"/><circle cx="472.6" cy="223.4" r="0.9" opacity="0.48"/><circle cx="139.7" cy="38.0" r="0.75" opacity="0.32"/><circle cx="248.6" cy="242.8" r="1.3" opacity="0.51"/><circle cx="298.3" cy="156.9" r="0.9" opacity="0.35"/><circle cx="286.0" cy="231.0" r="1.3" opacity="0.36"/><circle cx="7.8" cy="201.5" r="1.65" opacity="0.30"/><circle cx="467.2" cy="166.4" r="0.75" opacity="0.29"/><circle cx="470.6" cy="38.9" r="0.9" opacity="0.47"/><circle cx="111.0" cy="256.0" r="1.65" opacity="0.46"/><circle cx="274.8" cy="192.4" r="0.9" opacity="0.56"/><circle cx="342.6" cy="38.2" r="0.9" opacity="0.25"/><circle cx="477.9" cy="157.2" r="0.9" opacity="0.42"/><circle cx="448.1" cy="54.6" r="1.65" opacity="0.45"/><circle cx="342.1" cy="18.6" r="1.65" opacity="0.30"/><circle cx="254.7" cy="243.4" r="0.9" opacity="0.59"/><circle cx="174.7" cy="44.8" r="0.75" opacity="0.46"/><circle cx="420.9" cy="67.9" r="0.9" opacity="0.39"/></g>
-            <g fill="none" stroke="#91b8df" stroke-width="1.1">
-              <polygon points="255,45.9 420,105.3 370,197.1 120,218.7 95,129.6"/>
-              <path d="M95 129.6 246 136 370 197.1 M255 45.9 246 136 120 218.7" stroke-dasharray="3 5"/>
-            </g>
-            <circle cx="246" cy="136" r="3" fill="#6b9dd1"/>
-          </svg>
-          <button class="constellation-node node-ai" type="button" data-interest="ai" style="--x:51%;--y:17%" aria-pressed="true" aria-controls="curiosity-detail"><span>Physical AI</span></button>
-          <button class="constellation-node node-bio" type="button" data-interest="bio" style="--x:84%;--y:39%" aria-pressed="false" aria-controls="curiosity-detail"><span>Biological AI</span></button>
-          <button class="constellation-node node-policy" type="button" data-interest="policy" style="--x:74%;--y:73%" aria-pressed="false" aria-controls="curiosity-detail"><span>AI &amp; policy</span></button>
-          <button class="constellation-node node-philosophy" type="button" data-interest="philosophy" style="--x:24%;--y:81%" aria-pressed="false" aria-controls="curiosity-detail"><span>People &amp; ideas</span></button>
-          <button class="constellation-node node-innovation" type="button" data-interest="innovation" style="--x:19%;--y:48%" aria-pressed="false" aria-controls="curiosity-detail"><span>Entrepreneurship</span></button>
-        </div>
+        <figure class="interest-sky">
+          <div class="constellation-map" data-active="ai" role="group" aria-label="Select an interest in Cassiopeia" aria-describedby="sky-caption">
+            <canvas class="interest-field" id="interest-field" aria-hidden="true"></canvas>
+            <svg class="sky-dust" viewBox="0 0 500 256" fill="#4284c9" preserveAspectRatio="none" aria-hidden="true">
+              <circle cx="199.8" cy="51.0" r="1" opacity="0.37"/><circle cx="263.1" cy="176.8" r="1.3" opacity="0.39"/><circle cx="71.4" cy="250.0" r="0.75" opacity="0.39"/><circle cx="154.7" cy="33.7" r="1.3" opacity="0.20"/><circle cx="455.7" cy="249.0" r="1.6" opacity="0.42"/><circle cx="17.3" cy="127.4" r="1.6" opacity="0.34"/><circle cx="236.3" cy="20.8" r="1" opacity="0.30"/><circle cx="72.9" cy="110.3" r="1.3" opacity="0.40"/><circle cx="55.9" cy="132.1" r="1.6" opacity="0.27"/><circle cx="351.6" cy="246.0" r="1.3" opacity="0.34"/><circle cx="425.1" cy="179.1" r="1.3" opacity="0.37"/><circle cx="302.3" cy="43.2" r="1.3" opacity="0.39"/><circle cx="259.5" cy="145.7" r="1.3" opacity="0.31"/><circle cx="206.9" cy="91.1" r="0.75" opacity="0.28"/><circle cx="44.6" cy="17.1" r="1.3" opacity="0.22"/><circle cx="178.1" cy="225.2" r="1" opacity="0.41"/><circle cx="481.1" cy="242.5" r="1" opacity="0.41"/><circle cx="386.2" cy="123.8" r="1.3" opacity="0.21"/><circle cx="346.0" cy="135.1" r="1.6" opacity="0.24"/><circle cx="369.3" cy="14.6" r="1.3" opacity="0.23"/><circle cx="377.0" cy="121.9" r="1.6" opacity="0.36"/><circle cx="152.2" cy="249.8" r="1.3" opacity="0.49"/><circle cx="201.2" cy="95.6" r="1.6" opacity="0.39"/><circle cx="202.0" cy="204.8" r="1.3" opacity="0.37"/><circle cx="259.5" cy="173.3" r="1.6" opacity="0.24"/><circle cx="366.0" cy="115.6" r="1.3" opacity="0.24"/><circle cx="490.7" cy="116.1" r="1" opacity="0.33"/><circle cx="123.2" cy="194.5" r="1" opacity="0.39"/><circle cx="359.3" cy="15.8" r="1.3" opacity="0.23"/><circle cx="275.5" cy="176.3" r="1.3" opacity="0.47"/><circle cx="193.4" cy="200.6" r="0.75" opacity="0.28"/><circle cx="126.8" cy="37.5" r="0.75" opacity="0.30"/><circle cx="389.2" cy="82.3" r="1" opacity="0.34"/><circle cx="385.6" cy="34.0" r="0.75" opacity="0.31"/><circle cx="122.8" cy="77.1" r="1.3" opacity="0.27"/><circle cx="165.1" cy="207.2" r="1" opacity="0.30"/><circle cx="251.2" cy="156.4" r="1.3" opacity="0.49"/><circle cx="46.8" cy="175.5" r="1" opacity="0.30"/><circle cx="193.0" cy="199.5" r="0.75" opacity="0.47"/><circle cx="16.5" cy="196.7" r="1.3" opacity="0.39"/><circle cx="184.5" cy="78.4" r="1.6" opacity="0.35"/><circle cx="160.7" cy="199.0" r="0.75" opacity="0.29"/><circle cx="451.8" cy="206.0" r="1" opacity="0.40"/><circle cx="329.5" cy="71.2" r="0.75" opacity="0.27"/><circle cx="156.1" cy="193.7" r="1.3" opacity="0.45"/><circle cx="362.5" cy="60.4" r="1.3" opacity="0.42"/><circle cx="112.3" cy="212.6" r="1" opacity="0.19"/><circle cx="245.9" cy="211.8" r="1.3" opacity="0.26"/><circle cx="291.3" cy="24.9" r="1.3" opacity="0.39"/><circle cx="298.6" cy="236.2" r="1.3" opacity="0.31"/><circle cx="254.0" cy="243.4" r="1" opacity="0.23"/><circle cx="414.2" cy="235.6" r="1.6" opacity="0.25"/><circle cx="241.5" cy="224.2" r="0.75" opacity="0.33"/><circle cx="71.0" cy="246.2" r="1" opacity="0.43"/><circle cx="127.4" cy="71.0" r="1" opacity="0.41"/>
+            </svg>
+            <div class="sky-plot">
+              <!-- Cassiopeia, J2000. Segin, Ruchbah, Gamma Cas, Schedar and Caph. -->
+              <svg class="constellation-lines" viewBox="0 0 500 140" aria-hidden="true">
+                <polyline points="55.00,7.00 171.21,87.00 267.65,41.70 371.94,131.95 445.00,7.00" fill="none" stroke="#83abd4" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+              </svg>
+              <button type="button" class="constellation-node node-innovation" data-interest="innovation"
+                style="--x:11.0000%;--y:5.0000%" aria-pressed="false"
+                aria-controls="curiosity-detail" aria-description="Segin, ε Cas">
+                <span>Entrepreneurship<small aria-hidden="true">Segin</small></span>
+              </button>
+              <button type="button" class="constellation-node node-philosophy" data-interest="philosophy"
+                style="--x:34.2416%;--y:62.1407%" aria-pressed="false"
+                aria-controls="curiosity-detail" aria-description="Ruchbah, δ Cas">
+                <span>People &amp; ideas<small aria-hidden="true">Ruchbah</small></span>
+              </button>
+              <button type="button" class="constellation-node node-ai" data-interest="ai"
+                style="--x:53.5296%;--y:29.7833%" aria-pressed="true"
+                aria-controls="curiosity-detail" aria-description="Tiansi, γ Cas">
+                <span>Physical AI<small aria-hidden="true">Tiansi</small></span>
+              </button>
+              <button type="button" class="constellation-node node-policy" data-interest="policy"
+                style="--x:74.3874%;--y:94.2498%" aria-pressed="false"
+                aria-controls="curiosity-detail" aria-description="Schedar, α Cas">
+                <span>AI &amp; policy<small aria-hidden="true">Schedar</small></span>
+              </button>
+              <button type="button" class="constellation-node node-bio" data-interest="bio"
+                style="--x:89.0000%;--y:5.0000%" aria-pressed="false"
+                aria-controls="curiosity-detail" aria-description="Caph, β Cas">
+                <span>Biological AI<small aria-hidden="true">Caph</small></span>
+              </button>
+            </div>
+          </div>
+          <figcaption id="sky-caption"><em>Cassiopeia</em> <span aria-hidden="true">·</span> Visible from Long Island and Atlanta</figcaption>
+        </figure>
         <div class="curiosity-detail" id="curiosity-detail" aria-live="polite">
           <p hidden id="curiosity-detail-kicker">AI &amp; INTELLIGENT SYSTEMS</p>
           <h3 id="curiosity-detail-title">Machines that can act in the world — Physical AI</h3>
