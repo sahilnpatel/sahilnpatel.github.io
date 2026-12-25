@@ -88,6 +88,61 @@
 
   const events = new AbortController();
   const options = { passive: true, signal: events.signal };
+
+  // Follow the chart's actual x coordinates, including on narrow screens.
+  function prepareTrace() {
+    const root = document.documentElement;
+    if (motion.matches || root.hasAttribute('data-cassiopeia-seen') ||
+        !window.IntersectionObserver || !CSS.supports('clip-path', 'inset(0)')) return;
+    const line = map.querySelector('.constellation-lines');
+    const nodes = Array.from(map.querySelectorAll('.constellation-node'));
+    if (!line || nodes.length !== 5) return;
+    nodes.forEach((node, i) => {
+      line.style.setProperty('--point' + i, node.style.getPropertyValue('--x'));
+      node.style.setProperty('--arrival', i * 360 + 'ms');
+    });
+
+    let visible = false;
+    let ready = window.scrollY > 0;
+    let timer;
+    function stopWatching() {
+      observer.disconnect();
+      clearTimeout(timer);
+      window.removeEventListener('scroll', allowTrace);
+    }
+    function finish() {
+      stopWatching();
+      delete map.dataset.trace;
+    }
+    function start() {
+      if (!visible || !ready || map.dataset.trace !== 'waiting') return;
+      stopWatching();
+      root.dataset.cassiopeiaSeen = '';
+      map.dataset.trace = 'playing';
+    }
+    function allowTrace() {
+      ready = true;
+      start();
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.intersectionRatio >= .82;
+      start();
+    }, { threshold: .82 });
+    map.dataset.trace = 'waiting';
+    observer.observe(map);
+    // On tall screens give the name animation time to finish unless the reader scrolls.
+    if (!ready) {
+      window.addEventListener('scroll', allowTrace, { ...options, once: true });
+      timer = setTimeout(allowTrace, 4200);
+    }
+    map.addEventListener('animationend', event => {
+      if (event.animationName === 'star-halo' && event.target === nodes.at(-1)) finish();
+    }, options);
+    motion.addEventListener('change', finish, options);
+    events.signal.addEventListener('abort', finish, { once:true });
+  }
+  prepareTrace();
+
   map.addEventListener('pointermove', follow, options);
   map.addEventListener('pointerleave', leave, options);
   map.addEventListener('pointercancel', leave, options);

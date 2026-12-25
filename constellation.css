@@ -134,6 +134,38 @@ footer { border-top:1px solid var(--line); padding:1.1rem 0 1.8rem; color:var(--
 .constellation-node:hover span,.constellation-node:focus-visible span { text-decoration:underline }
 .constellation-node[aria-pressed=true]::before,.constellation-node:hover::before { transform:scale(1.35); background:#0967ce }
 .constellation-node[aria-pressed=true]::after { border-color:#9bc5ec; box-shadow:0 0 0 5px #e2f1ff80 }
+
+/* Only the five stars and their connecting stroke move. Labels stay in place. */
+@media screen and (prefers-reduced-motion:no-preference) {
+  [data-trace="waiting"] .constellation-lines { visibility:hidden }
+  [data-trace="waiting"] .constellation-node::before { opacity:.42; scale:.86 }
+  [data-trace="waiting"] .constellation-node::after { opacity:0 }
+  [data-trace="playing"] .constellation-lines {
+    animation:draw-cassiopeia 1440ms cubic-bezier(.3,.05,.48,1) 90ms backwards;
+  }
+  [data-trace="playing"] .constellation-node::before {
+    animation:star-light 480ms ease-out var(--arrival) backwards;
+  }
+  [data-trace="playing"] .constellation-node::after {
+    animation:star-halo 480ms ease-out var(--arrival) backwards;
+  }
+  @keyframes draw-cassiopeia {
+    from { clip-path:inset(0 calc(100% - var(--point0)) 0 0) }
+    25%  { clip-path:inset(0 calc(100% - var(--point1)) 0 0) }
+    50%  { clip-path:inset(0 calc(100% - var(--point2)) 0 0) }
+    75%  { clip-path:inset(0 calc(100% - var(--point3)) 0 0) }
+    to   { clip-path:inset(0 calc(100% - var(--point4)) 0 0) }
+  }
+  @keyframes star-light {
+    from { opacity:.42; scale:.86 }
+    22%  { opacity:1; scale:1.17; background-color:#2287e2 }
+    to   { opacity:1; scale:1 }
+  }
+  @keyframes star-halo {
+    from { opacity:0; box-shadow:0 0 0 0 #79bdff00 }
+    26%  { opacity:1; box-shadow:0 0 11px 1px #76baff65, inset 0 0 11px 2px #98d4ff66 }
+  }
+}
 .curiosity-detail { padding-left:clamp(1.6rem,3.2vw,2.8rem); border-left:1px solid var(--line) }
 .curiosity-detail h3 { max-width:29ch; margin-bottom:1rem }
 .curiosity-detail .read-more { margin-top:1.18rem }
