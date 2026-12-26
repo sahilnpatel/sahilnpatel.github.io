@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-26-meta-glasses-injunction",
+      "date": "2026-12-26",
+      "title": "Dutch court blocks Meta smart-glasses sales",
+      "summary": "Amsterdam District Court announced on December 24, 2026 that it had provisionally barred Meta smart-glasses sales in the Netherlands and processing of recordings of Dutch residents, including for AI training. The court found inadequate privacy safeguards and no demonstrated lawful basis for processing the personal data. The order makes product design and bystander privacy immediate constraints on deploying wearable AI.",
+      "question": "What safeguards would let bystanders meaningfully control whether wearable AI records and processes their data?",
+      "sources": [
+        {
+          "title": "Verkoop Meta-bril in Nederland verboden",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-25-altman-capability-limits",
       "date": "2026-12-25",
       "title": "Altman proposes federal limits on AI capabilities",
