@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-27-india-safety-consultation",
+      "date": "2026-12-27",
+      "title": "India considers mandatory AI safety evaluations",
+      "summary": "The Times of India reported on December 25, 2026 that India is consulting on mandatory evaluations of advanced AI models before launch and after significant changes. Options include incident reporting and human review of consequential AI decisions, including healthcare decisions. These proposals would connect model testing with accountability for deployed systems; they are not enacted requirements.",
+      "question": "Should mandatory AI testing depend on a model’s general capabilities, its intended use, or both?",
+      "sources": [
+        {
+          "title": "Pre-launch safety checks for AI models may soon be must",
+          "url": "https://timesofindia.indiatimes.com/india/pre-launch-safety-checks-for-ai-models-may-soon-be-must/articleshow/137030565.cms"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-26-meta-glasses-injunction",
       "date": "2026-12-26",
       "title": "Dutch court blocks Meta smart-glasses sales",
