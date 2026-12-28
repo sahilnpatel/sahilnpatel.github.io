@@ -2,6 +2,32 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-28-cancer-detection-access",
+      "date": "2026-12-28",
+      "title": "AI cancer detection raises questions about unequal access",
+      "summary": "Times Union reported on December 26, 2026 on out-of-pocket fees for AI-assisted mammography. Some practices charge for the additional analysis while others include it without an extra fee, making access depend partly on payment arrangements. The report highlights a healthcare-policy problem: availability of an AI tool does not by itself establish equitable access or clinical benefit.",
+      "question": "How should policymakers evaluate clinical evidence and payment models together when AI-assisted screening becomes available?",
+      "sources": [
+        {
+          "title": "Should patients pay extra for AI cancer detection?",
+          "url": "https://www.timesunion.com/health/article/ai-healthcare-technology-cancer-detection-22571031.php"
+        }
+      ]
+    },
+    {
+      "id": "ai-policy-2026-12-28-china-ai-chip-bill",
+      "date": "2026-12-28",
+      "title": "China AI-chip export controls move toward law",
+      "summary": "Reuters reported on December 27, 2026 that President Trump said he would let Congress’s AI-chip export-control bill become law without signing it. The legislation includes chip-tracking requirements intended to prevent smuggling. The report describes his announced course; it does not by itself establish that enactment had already occurred. The development shows how access to computing hardware remains a central instrument of AI national-security policy.",
+      "question": "What evidence should determine whether chip-tracking rules reduce diversion without blocking legitimate research and trade?",
+      "sources": [
+        {
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-28-gemini-safeguards",
       "date": "2026-12-28",
       "title": "Google introduces Gemini safeguards for encryption security",
