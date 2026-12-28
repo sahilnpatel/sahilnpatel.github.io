@@ -2,15 +2,15 @@
   "version": 1,
   "entries": [
     {
-      "id": "ai-policy-2026-12-28-cancer-detection-access",
+      "id": "ai-policy-2026-12-28-gemini-safeguards",
       "date": "2026-12-28",
-      "title": "AI cancer detection raises questions about unequal access",
-      "summary": "Times Union reported on December 26, 2026 on out-of-pocket fees for AI-assisted mammography. Some practices charge for the additional analysis while others include it without an extra fee, making access depend partly on payment arrangements. The report highlights a healthcare-policy problem: availability of an AI tool does not by itself establish equitable access or clinical benefit.",
-      "question": "How should policymakers evaluate clinical evidence and payment models together when AI-assisted screening becomes available?",
+      "title": "Google introduces Gemini safeguards for encryption security",
+      "summary": "Reuters reported on December 27, 2026 that Google is rolling out Gemini safeguards against weakening widely used encryption. Google also plans to clarify its usage policy while retaining defensive security assistance. This is a company safeguard rollout, not a new government rule.",
+      "question": "What independent evidence should show that safeguards prevent harmful assistance while preserving legitimate defensive work?",
       "sources": [
         {
-          "title": "Should patients pay extra for AI cancer detection?",
-          "url": "https://www.timesunion.com/health/article/ai-healthcare-technology-cancer-detection-22571031.php"
+          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
         }
       ]
     },
@@ -28,15 +28,15 @@
       ]
     },
     {
-      "id": "ai-policy-2026-12-28-gemini-safeguards",
+      "id": "ai-policy-2026-12-28-cancer-detection-access",
       "date": "2026-12-28",
-      "title": "Google introduces Gemini safeguards for encryption security",
-      "summary": "Reuters reported on December 27, 2026 that Google is rolling out Gemini safeguards against weakening widely used encryption. Google also plans to clarify its usage policy while retaining defensive security assistance. This is a company safeguard rollout, not a new government rule.",
-      "question": "What independent evidence should show that safeguards prevent harmful assistance while preserving legitimate defensive work?",
+      "title": "AI cancer detection raises questions about unequal access",
+      "summary": "Times Union reported on December 26, 2026 on out-of-pocket fees for AI-assisted mammography. Some practices charge for the additional analysis while others include it without an extra fee, making access depend partly on payment arrangements. The report highlights a healthcare-policy problem: availability of an AI tool does not by itself establish equitable access or clinical benefit.",
+      "question": "How should policymakers evaluate clinical evidence and payment models together when AI-assisted screening becomes available?",
       "sources": [
         {
-          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-          "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
+          "title": "Should patients pay extra for AI cancer detection?",
+          "url": "https://www.timesunion.com/health/article/ai-healthcare-technology-cancer-detection-22571031.php"
         }
       ]
     },
