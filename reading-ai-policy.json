@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-28-gemini-safeguards",
+      "date": "2026-12-28",
+      "title": "Google introduces Gemini safeguards for encryption security",
+      "summary": "Reuters reported on December 27, 2026 that Google is rolling out Gemini safeguards against weakening widely used encryption. Google also plans to clarify its usage policy while retaining defensive security assistance. This is a company safeguard rollout, not a new government rule.",
+      "question": "What independent evidence should show that safeguards prevent harmful assistance while preserving legitimate defensive work?",
+      "sources": [
+        {
+          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-27-india-safety-consultation",
       "date": "2026-12-27",
       "title": "India considers mandatory AI safety evaluations",
