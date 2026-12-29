@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-29-safety-declarations",
+      "date": "2026-12-29",
+      "title": "Sworn declarations challenge AI labs’ safety governance",
+      "summary": "Reuters reported on December 28, 2026 that researchers’ sworn declarations allege weakened safety reviews at major AI labs. OpenAI and Anthropic dispute the claims, which Reuters could not independently verify. The litigation tests whether voluntary safeguards need enforceable independent oversight.",
+      "question": "What records should independent reviewers receive to determine whether a safety review genuinely constrained a release decision?",
+      "sources": [
+        {
+          "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+          "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-28-gemini-safeguards",
       "date": "2026-12-28",
       "title": "Google introduces Gemini safeguards for encryption security",
