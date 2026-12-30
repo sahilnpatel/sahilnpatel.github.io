@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-30-fca-agent-permissions",
+      "date": "2026-12-30",
+      "title": "FCA focuses on control over personal AI agents",
+      "summary": "The UK Financial Conduct Authority reported on December 29, 2026 that 12% of surveyed adults would let an AI agent invest a hypothetical £100 without approving every trade. Its accompanying consumer advice emphasizes clear permissions, action limits and revocable access. This is guidance, not a new rule; it makes control over an agent’s actions a concrete consumer-protection issue.",
+      "question": "Which agent actions should require fresh approval even after a user has granted broad permission?",
+      "sources": [
+        {
+          "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-29-safety-declarations",
       "date": "2026-12-29",
       "title": "Sworn declarations challenge AI labs’ safety governance",
