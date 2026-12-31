@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2026-12-31-governors-safety-framework",
+      "date": "2026-12-31",
+      "title": "Five governors coordinate on frontier AI safety",
+      "summary": "New Jersey’s governor’s office announced on December 30, 2026 that five governors are coordinating an AI safety framework covering independent testing, incident disclosure, liability and emergency shutdown authority. They want outside evaluators to have access comparable to developers’ own staff. This is a policy blueprint, not enacted legislation; its significance is the attempt to align state oversight.",
+      "question": "How can developer-funded evaluators remain independent, and who should decide when their findings justify stopping a deployment?",
+      "sources": [
+        {
+          "title": "Governor Sherrill Announces Joint Effort on AI Safety with Other Governors",
+          "url": "https://www.nj.gov/governor/news/2026/20261230a.shtml"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-30-fca-agent-permissions",
       "date": "2026-12-30",
       "title": "FCA focuses on control over personal AI agents",
