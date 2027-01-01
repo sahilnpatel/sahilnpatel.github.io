@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2027-01-01-raise-act-effective",
+      "date": "2027-01-01",
+      "title": "New York’s frontier AI reporting duties take effect",
+      "summary": "Reuters reported on January 1, 2027 that New York’s RAISE Act is now in force, requiring covered developers to report critical safety incidents within 72 hours. Larger developers face additional safety-framework and risk-assessment duties. The change turns transparency commitments into enforceable obligations.",
+      "question": "Should mandatory incident reporting include near misses, and how should regulators distinguish useful warnings from excessive reporting?",
+      "sources": [
+        {
+          "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+          "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2026-12-31-governors-safety-framework",
       "date": "2026-12-31",
       "title": "Five governors coordinate on frontier AI safety",
