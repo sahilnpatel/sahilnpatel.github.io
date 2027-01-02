@@ -2,6 +2,19 @@
   "version": 1,
   "entries": [
     {
+      "id": "ai-policy-2027-01-02-jeffries-ai-pause",
+      "date": "2027-01-02",
+      "title": "Jeffries calls for a pause in advanced AI development",
+      "summary": "Reuters reported on January 1, 2027 that Hakeem Jeffries called for a pause in advanced AI development in a Financial Times interview. His call raises the prospect of congressional restrictions, but it is not an enacted requirement.",
+      "question": "What measurable safety conditions should determine when a paused AI project can resume?",
+      "sources": [
+        {
+          "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+          "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+        }
+      ]
+    },
+    {
       "id": "ai-policy-2027-01-01-raise-act-effective",
       "date": "2027-01-01",
       "title": "New York’s frontier AI reporting duties take effect",
